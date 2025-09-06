@@ -1,0 +1,4801 @@
+id,nome_personagem,id_original
+1,Daiki Niwa,0
+2,Kojirou,1
+3,Miyabi,2
+4,Kenshin Himura,3
+5,Ayu Daikuuji,4
+6,Fakir,5
+7,Kuzan,6
+8,Casca,7
+9,Nakago,8
+10,Ali,9
+11,Chiaki Nagoya,10
+12,Gojou Sha,11
+13,Tarou Raimon,12
+14,Carossa,13
+15,Kuramori,14
+16,Eriko Kamata,15
+17,Sanae Nakajima,16
+18,Kasumi,17
+19,Tomoki Himi,18
+20,Ginko,19
+21,Sonou Mori,20
+22,Mamoru Sakimori,21
+23,Motsu Aboshi,22
+24,Kai Nishida,23
+25,Miu Fuurinji,24
+26,Envy,25
+27,Alice Carroll,26
+28,Makoto Kousaka,27
+29,Miki Hashiba,28
+30,Ran Mouri,29
+31,Seiya Tsukishima,30
+32,Atsushi Nagai,31
+33,Karen Onodera,32
+34,Aya Misaki,33
+35,Haruna Saotome,34
+36,Inuki,35
+37,Jing,36
+38,Rodoreamon,37
+39,Rinna Sawaki,38
+40,Azusa Ryougetsuin,39
+41,Yufa,40
+42,Charlotte Beatrix Marie Rhody Windam,41
+43,Yui Ikari,42
+44,Nanao Ise,43
+45,Sougo Okita,44
+46,Harmona,45
+47,Jamille Kaela,46
+48,Genma Shiranui,47
+49,Benio Amakusa,48
+50,Stephen Loud,49
+51,Kyle Marcus,50
+52,Shuichiro Oishi,51
+53,Trowa Barton,52
+54,Van,53
+55,Camus Pfalzgraf von Silvaner Lüneburg,54
+56,Ayame Shiina,55
+57,Ryuuki Shi,56
+58,Eve,57
+59,Maximilien Morrel,58
+60,Motoko Aoyama,59
+61,Keiko Takamura,60
+62,Shinnosuke Tokita,61
+63,Upa,62
+64,Ai Mori,63
+65,Lena Sayers,64
+66,Sara Werec,65
+67,Kisame Hoshigaki,66
+68,Yaya Nanto,67
+69,Yurine,68
+70,Jin Matsuoka,69
+71,Kisuke Urahara,70
+72,Pierrot Bolneze,71
+73,Chris Christopher,72
+74,Eugénie Danglars,73
+75,Hisui Kisaragi,74
+76,Yui Kirihara,75
+77,Hayato Kobayashi,76
+78,Unico,77
+79,Himeko Katagiri,78
+80,Wolfgang Grimmer,79
+81,Chitose Hibiya,80
+82,Jean Colbert,81
+83,Reiji Kageyama,82
+84,Dosshiru,83
+85,George Koizumi,84
+86,Mimiko Katsuragi,85
+87,Noboru Terao,86
+88,Kaito Kuroba,87
+89,Mikado Sanzenin,88
+90,Akira Touya,89
+91,Ken Joshima,90
+92,Duo Maxwell,91
+93,Kaori Makimura,92
+94,Dominikov,93
+95,Aleister Crowley III,94
+96,Sion Eltnam Atlasia,95
+97,Michiyo Asagi,96
+98,Batou,97
+99,Tomoya Shinohara,98
+100,Rei-Ginsei,99
+101,Pakkun,100
+102,Hanzo,101
+103,Naoto Kirihara,102
+104,Toshihiko Momota,103
+105,Benvolio de Frescobaldi,104
+106,Lily Hamilton,105
+107,Kuraudo Ooishi,106
+108,Sumika,107
+109,Reika Ko,108
+110,Soubi Agatsuma,109
+111,Magnum Ace,110
+112,Hayato Ijuuin,111
+113,Zero Kiryuu,112
+114,Taichi Yagami,113
+115,Shuro Tsukasa,114
+116,Chrno,115
+117,Sayla Mass,116
+118,Daichi Niwa,117
+119,Umpire,118
+120,Kyouya Hibari,119
+121,Ichiro Fujiki,120
+122,Artemis,121
+123,Meito Anizawa,122
+124,Reiji Fujita,123
+125,Youhei Murata,124
+126,Ayako Takasu,125
+127,Minako Aino,126
+128,Kanji Yoshikawa,127
+129,Haruhi Takamizawa,128
+130,Kaishuu Katsu,129
+131,Nguyen Bao,130
+132,Eledore Massis,131
+133,Botan,132
+134,Ryouma Sakamoto,133
+135,Lancer,134
+136,Linna Yamazaki,135
+137,Kazane,136
+138,Rain,137
+139,Ayaka Machida,138
+140,Feitan Portor,139
+141,Jin Oogami,140
+142,Franky,141
+143,Schneizel el Britannia,142
+144,Ryoma Sakamoto,143
+145,Hisayo,144
+146,Zorin Blitz,145
+147,Hitomi Kanzaki,146
+148,Sam Houston,147
+149,Gai Byacco,148
+150,Taizou Kawaguchi,149
+151,Manta Oyamada,150
+152,Kyou Aguri,151
+153,Marianne vi Britannia,152
+154,Noa,153
+155,John Brown,154
+156,Erika Vermillion,155
+157,Coyote Starrk,156
+158,Fuji-hime,157
+159,Goro Mutsumi,158
+160,Mishio Amano,159
+161,Kei Himuro,160
+162,Miyuki Takara,161
+163,Kozue Aoba,162
+164,Meier Link,163
+165,Teruo Kumai,164
+166,Kana Suouin,165
+167,David,166
+168,Shigeru Akagi,167
+169,Kaori Natsu,168
+170,Tatsuki Arisawa,169
+171,Mei Etou,170
+172,Sayuri,171
+173,Killua Zoldyck,172
+174,Satoshi Miwa,173
+175,Christopher Armalite,174
+176,Keisuke Yuuki,175
+177,Mayumi Shiina,176
+178,Bit Cloud,177
+179,Shunsuke Taki,178
+180,Shizuka Midoh,179
+181,Shuu,180
+182,Hecate,181
+183,Maaya Nanako,182
+184,Milfie,183
+185,Taizou Hasegawa,184
+186,Hanon Houshou,185
+187,Nekobus,186
+188,Kamui,187
+189,Naoji Ishizuki,188
+190,Hisashi Jonouchi,189
+191,Takashi Ichinomiya,190
+192,Nia Teppelin,191
+193,Rena Kunisaki,192
+194,Wei Fei Li,193
+195,Argo Gulskii,194
+196,Cesario,195
+197,Shion Uzuki,196
+198,Andrei Sergeivich Kalinin,197
+199,Kousuke Ochi,198
+200,Riko Fukamine,199
+201,Daisuke Hagiwara,200
+202,Iason Mink,201
+203,Umi Kajiwara,202
+204,Miyabi Shirogane,203
+205,Netto Hikari,204
+206,Ross Sylibus,205
+207,Tiriel,206
+208,Taishi Kuhonbutsu,207
+209,Risa Asakaze,208
+210,Sei Satou,209
+211,Paprika,210
+212,Shisshin,211
+213,Jo Katsuragi,212
+214,Arc Eda Ricolne,213
+215,Baron,214
+216,Leopold Scorpse,215
+217,Videl,216
+218,Eiji Kikumaru,217
+219,Magnus Lee,218
+220,Hitomi Shinonome,219
+221,Tomoe Marguerite,220
+222,Conrad,221
+223,Kou Seiya,222
+224,Hyatt,223
+225,Revy,224
+226,Ayame Sarutobi,225
+227,Anna Liebert,226
+228,Kyouichi Sudou,227
+229,Bellamy,228
+230,Valentine Villefort,229
+231,Gorobei Katayama,230
+232,Trish,231
+233,Age,232
+234,Kuriko Kazetsubaki,233
+235,Suzaku Kururugi,234
+236,Sayuri Amamiya,235
+237,Yoshio Ootori,236
+238,Takashi Takeda,237
+239,Gido,238
+240,Rena Rune,239
+241,Rivalz Cardemonde,240
+242, Yasuda,241
+243,Kurapika,242
+244,Lust,243
+245,Ayame,244
+246,Kazumi Yoshida,245
+247,Mashiro Kuna,246
+248,Kurako Hieda,247
+249,Rico,248
+250,Kotarou Katsura,249
+251,Asami Komiyama,250
+252,Yukio Tanaka,251
+253,Hatsune Arisaka,252
+254,Kakunojou Yuyama,253
+255,Izumi Orimoto,254
+256,Amon,255
+257,Galahad Eiger,256
+258,Devimon,257
+259,Ginji Amano,258
+260,Jessie Gartland,259
+261,Nono Nekomiya,260
+262,Yasuna Kamiizumi,261
+263,Amy,262
+264,Yoshito Kikuchi,263
+265,Ishimatsu,264
+266,Kaede Rukawa,265
+267,Sai,266
+268,Himeno Awayuki,267
+269,Zagashira,268
+270,Ichirou Miyata,269
+271,Mai Taniyama,270
+272,Kaoru Kamiya,271
+273,Shark Fujishiro,272
+274,Amidamaru,273
+275,Dextera,274
+276,Takumi Nomiya,275
+277,Kristeva,276
+278,Dortin,277
+279,Holland Novak,278
+280,Ryouji Suzuki,279
+281,Ayaka Yukihiro,280
+282,Knave,281
+283,Mako Nakarai,282
+284,Arf,283
+285,James Hawking,284
+286,Otaru Mamiya,285
+287,Cornelia li Britannia,286
+288,Elizabeth,287
+289,Bowman Jean,288
+290,Shiho Tsukishima,289
+291,Love Aikawa,290
+292,Ryou Masaoka,291
+293,Karen Sonomiya,292
+294,Buggy,293
+295,Kana Ushiro,294
+296,Mikuru Asahina,295
+297,Akari Fujisaki,296
+298,Prince Forsis,297
+299,Wapourif,298
+300,Mitsukuni Haninozuka,299
+301,Yukari Tanizaki,300
+302,Heinz Schneider,301
+303,Yajirobe,302
+304,Yumi Fukuzawa,303
+305,Mu La Flaga,304
+306,Yanagi Sakoshita,305
+307,Kirie Kojima,306
+308,Phantom,307
+309,Mayu Kanzaki,308
+310,Rossiu Adai,309
+311,Miho Nosaka,310
+312,Eriko Torii,311
+313,Boogiepop,312
+314,Lafiel Abriel,313
+315,Koutarou Azumamiya,314
+316,Gintoki Sakata,315
+317,Laura Bianci,316
+318,Fa Yuiry,317
+319,Rakshata Chawla,318
+320,Romeo Candorebanto Montague,319
+321,Ozuma,320
+322,Ling Yao,321
+323,Nakeem Greendina,322
+324,Alessandro XVIII,323
+325,Lise Harriette Meyer,324
+326,Tina Foster,325
+327,Aoshi Shinomori,326
+328,Mischa Stravinskaya,327
+329,Chika Itou,328
+330,Dark Mousy,329
+331,Meru Otonashi,330
+332,Mary Kenwood,331
+333,Ayaka Kurusugawa,332
+334,Natsuhiko Taki,333
+335,Sirius de Alisia,334
+336,Houju Kou,335
+337,Eustoma,336
+338,Meimi Haneoka,337
+339,Kumo Shiroi,338
+340,Chan,339
+341,Günter von Christ,340
+342,Akira Sendou,341
+343,Count D,342
+344,Mayu,343
+345,Sayaka Kamijou,344
+346,Kazuharu Fukuyama,345
+347,Nodoka Yashi,346
+348,Haruka Tenou,347
+349,Maya Orihara,348
+350,Michelle Cheung,349
+351,Sachiko Ogasawara,350
+352,Tatsumi Saiga,351
+353,Robin Sena,352
+354,Pinoko,353
+355,Shion Toumori,354
+356,Sana Nobuto,355
+357,Rinko Jerrard,356
+358,Irene Vincent,357
+359,Kaname Chidori,358
+360,Rin,359
+361,Kiyosumi Sengoku,360
+362,Gohan Son,361
+363,Peppo,362
+364,Nozomi Yumehara,363
+365,Leeron Littner,364
+366,Girl,365
+367,Tatsuhiro Satou,366
+368,Ramika Lee,367
+369,Kirei Kotomine,368
+370,The Communicator,369
+371,Risaki Nishida,370
+372,Limelda Jorg,371
+373,Slash,372
+374,D-Roy Linker,373
+375,Firo Prochainezo,374
+376,Monique,375
+377,Argos XIV Cardair,376
+378,Chaozu,377
+379,Yuuji Kagura,378
+380,Setsuna,379
+381,Ai Haibara,380
+382,Eita Tanaka,381
+383,Inkara,382
+384,Natsumi,383
+385,Kou Taiki,384
+386,Guildias,385
+387,Akane Aki,386
+388,Kirika Yuumura,387
+389,Chiharu Tanaka,388
+390,Yasutora Sado,389
+391,Rubel,390
+392,Ensei Rou,391
+393,Ruri Himeyuri,392
+394,Wales Tudor,393
+395,Touji Suzuhara,394
+396,Renge Houshakuji,395
+397,Edo Phoenix,396
+398,Shinichi Okazaki,397
+399,Alv Jenever,398
+400,Iggy,399
+401,Makoto Narita,400
+402,Maho Izawa,401
+403,Miyu,402
+404,Tokuji,403
+405,Emiko Niwa,404
+406,Sakurako Shiina,405
+407,Hanabi Ozora,406
+408,Kirara,407
+409,Joshua Christopher,408
+410,Shinjirou Hayashida,409
+411,Akane Motomiya,410
+412,Wen Yee Li,411
+413,Yazoo,412
+414,Rin Toosaka,413
+415,Kurotowa,414
+416,Miori Sahara,415
+417,Jun Kitagawa,416
+418,Kiba Inuzuka,417
+419,Yuu Kanda,418
+420,Left Hand,419
+421,Tooya,420
+422,Weiss Edge,421
+423,Ryuusaki Kazushi,422
+424,Izumi Maki,423
+425,Ayumu Aizawa,424
+426,Kon,425
+427,Shouko Fuyuumi,426
+428,Ayumu Kasuga,427
+429,Ryuuren Ran,428
+430,Alphonse Elric,429
+431,Akira Okuzaki,430
+432,Otoha,431
+433,Karen Joshua,432
+434,Bright Noa,433
+435,Daisuke Niwa,434
+436,Suno,435
+437,Kagura Tennouzu,436
+438,Skull Man,437
+439,Juliet Fiammata Asto Capulet,438
+440,Freya,439
+441,Makoto Saotome,440
+442,Zola,441
+443,Behemoth,442
+444,Curio,443
+445,Ushio Amamiya,444
+446,Number 3,445
+447,Drake Anderson,446
+448,Dyce,447
+449,William Jones,448
+450,Pazu,449
+451,Mia Connery,450
+452,Alti,451
+453,Ran,452
+454,Gimmy Adai,453
+455,Saki,454
+456,Sayaka Imamiya,455
+457,Pan,456
+458,Enzan Ijuuin,457
+459,Shia,458
+460,Nao Yuuki,459
+461,Yumi Ikoma,460
+462,Mireille Bouquet,461
+463,Yukari Kamioka,462
+464,Sousuke Kawara,463
+465,Alex Row,464
+466,Tomari Kurusu,465
+467,Fujitaka Kinomoto,466
+468,Leila,467
+469,Bandou,468
+470,Ted A. Adams,469
+471,Tanukichi,470
+472,Nekoko,471
+473,Char Aznable,472
+474,Chika Ogiue,473
+475,Takako Itsukushima,474
+476,Hikari Hoshino,475
+477,Henrietta de Tristain,476
+478,Seiji Amasawa,477
+479,Kuro,478
+480,Howl,479
+481,Mercédès Morcerf,480
+482,Yuusuke Katou,481
+483,Kaede Nagase,482
+484,Kouyou Kasugai,483
+485,Sensei,484
+486,Kotonoha Katsura,485
+487,Kai Suwabara,486
+488,Sena Izumi,487
+489,Akiko Fujiwara no,488
+490,Carrot Glace,489
+491,Jack,490
+492,Takumi Ichinose,491
+493,Kiyoh Littner,492
+494,Takashi Kamiyama,493
+495,Machi,494
+496,Tooru Suzushima,495
+497,Alastor,496
+498,Kaere Kimura,497
+499,Maron,498
+500,Girochi,499
+501,Joe,500
+502,Takuan,501
+503,Hikaru Shidou,502
+504,Shuuhei Hisagi,503
+505,Mizuho Miyanokouji,504
+506,Abelia,505
+507,Yasunobu Hattori,506
+508,Shimotsuki Kuze,507
+509,Hanatarou Yamada,508
+510,Asuka Ran,509
+511,Hakuoro,510
+512,Ayumu Ohme,511
+513,Gin,512
+514,Touno,513
+515,Isamu Fujisaki,514
+516,Lingshen Chao,515
+517,Heisuke Toudou,516
+518,Fasalina,517
+519,Number Zero,518
+520,Thoma,519
+521,Kyouichi Houraiji,520
+522,Kazuha Tooyama,521
+523,Paptimus Scirocco,522
+524,Sayoko Kurosaki,523
+525,Kyouko Sasagawa,524
+526,Rei Ayanami,525
+527,Okoi Kisaragi,526
+528,Zefie,527
+529,Kotomi Shiozaki,528
+530,Kei Tsuchiya,529
+531,Sumomo,530
+532,Ken Amafuji,531
+533,Aaroniero Arruruerie,532
+534,Kyouji Tachibana,533
+535,Temari,534
+536,Tenten,535
+537,The Laughing Man,536
+538,Afro Samurai,537
+539,Ernest Ravide,538
+540,Guys,539
+541,Ayane,540
+542,Eclair Tonnerre,541
+543,Saya,542
+544,Lantis,543
+545,Chiku-tan,544
+546,Darry Adai,545
+547,Kaname Kuran,546
+548,V.V.,547
+549,Momo,548
+550,Kai Nagase,549
+551,Daiki Asuka,550
+552,Raquel Casull,551
+553,Kanji Sasahara,552
+554,Opera Vectra,553
+555,Nanami Takahashi,554
+556,L Lawliet,555
+557,Ryouji Kaji,556
+558,Koyomi Yoimachi,557
+559,Elsa DeSica,558
+560,Kousuke Ueki,559
+561,Hinaichigo,560
+562,Aisha Clanclan,561
+563,Siesta,562
+564,Ah-kun,563
+565,Haine Otomiya,564
+566,Shizuru Fujino,565
+567,Hinako Tsuwabuki,566
+568,Zeig,567
+569,Harulu Ajiba,568
+570,Haruhiko Amami,569
+571,Uzura,570
+572,Berta Kästner,571
+573,Maru,572
+574,Sasuke Uchiha,573
+575,Sekai Saionji,574
+576,Kaori Misaka,575
+577,Bu-Ling Huang,576
+578,Chico,577
+579,Yamu,578
+580,Kaede Shiranui,579
+581,Saito Hiraga,580
+582,Yuuta,581
+583,Rolan,582
+584,Richard Guyot,583
+585,Ryo Kuroyanagi,584
+586,Mariko Kurama,585
+587,Aoi Senoh,586
+588,Mutsuki Uehara,587
+589,Momo Aikawa,588
+590,Sara,589
+591,Ryou Bakura,590
+592,Tenitsu,591
+593,Apollo,592
+594,Rafaela,593
+595,Benawi,594
+596,Kagami Mikage,595
+597,Oiwa Tamiya,596
+598,Gwendal von Voltaire,597
+599,Ferio,598
+600,Yukinari Fujiwara no,599
+601,Kelly Wong,600
+602,Ryouhei Sasagawa,601
+603,Kino,602
+604,Alexiel,603
+605,Gally,604
+606,Yukiya Ayase,605
+607,Gyumao,606
+608,Zephiris,607
+609,Keisuke Takahashi,608
+610,Kakeru,609
+611,Youji Sagan,610
+612,Gascogne Rheingau,611
+613,Shin Natsume,612
+614,Chiharu Asagiri,613
+615,Canti,614
+616,Meer Campbell,615
+617,Fuuta de la Stella,616
+618,Kuu,617
+619,Portia Clemenza di Ebe,618
+620,Lain Iwakura,619
+621,C.C.,620
+622,Wataru Mitani,621
+623,Oyaji,622
+624,Haruko Haruhara,623
+625,Bernard Chatelet,624
+626,Izuru Kira,625
+627,Ryou Ninomiya,626
+628,Claus Valca,627
+629,Lotte Liese,628
+630,Spinel Sun,629
+631,Pricilla,630
+632,Sergeant Murasaki,631
+633,Hideki Motosuwa,632
+634,Izumi Sawatari,633
+635,Relena Darlian,634
+636,Takaya Abe,635
+637,Satoko Houjou,636
+638,Ayuki Mari,637
+639,Seki Ray Shiroe,638
+640,Misuzu Arito,639
+641,Rikugou,640
+642,Sanri Wakana,641
+643,Akaya Kirihara,642
+644,Eikichi Onizuka,643
+645,Integra Fairbrook Wingates Hellsing,644
+646,Gilbert G.P Guilford,645
+647,Kino (original),646
+648,Andrea Cavalcanti,647
+649,Bora,648
+650,Yuuna Akashi,649
+651,Mai Kashiwagi,650
+652,Koushi Inuzuka,651
+653,Kitsurubami,652
+654,Ryuutarou Mine,653
+655,Sis,654
+656,Jennifer,655
+657,Gainer Sanga,656
+658,Hanabusa Aidou,657
+659,Yoko Sagisawa,658
+660,Hisako Kajiura,659
+661,Kotori Shirakawa,660
+662,Anon,661
+663,Himiko Kudou,662
+664,Chikage,663
+665,Lula,664
+666,Zangetsu,665
+667,Itta Suzuki,666
+668,Ritsuko Akagi,667
+669,Suzuka Asahina,668
+670,Hiroshi Karigari,669
+671,Isao Kondou,670
+672,Maria Graceburt,671
+673,Shizuku Tsukishima,672
+674,Shippou,673
+675,Ishikawa,674
+676,Szilard Quates,675
+677,Senri Shiki,676
+678,Musashi,677
+679,Rin Kokonoe,678
+680,Kaneru Nidou,679
+681,Hiroshi Nakano,680
+682,Sakon Tachibana,681
+683,Isami Kondou,682
+684,Erstin Ho,683
+685,Bai Ji-Shin Chang,684
+686,Yoko Machi,685
+687,Taizou Kirihara,686
+688,Kyouya Ootori,687
+689,Vaclav Havel,688
+690,Noel,689
+691,Vegeta Jr.,690
+692,The Black Swordsman,691
+693,Subaru Nakajima,692
+694,Aiko,693
+695,Nyarth,694
+696,Mawata Awayuki,695
+697,Izumi Curtis,696
+698,Cell Jr.,697
+699,Alice Eve,698
+700,Usagi Tsukino,699
+701,Goemon Ishikawa XIII,700
+702,Akemi,701
+703,Daedalus Yumeno,702
+704,Canal Vorfeed,703
+705,Tsubasa,704
+706,Takuto Kira,705
+707,Haruaki Akai,706
+708,Rin Kamishiro,707
+709,Void,708
+710,Rem,709
+711,Maya,710
+712,Seiichirou Sano,711
+713,Saori Shikijou,712
+714,Shii-chan,713
+715,Tae Anegasaki,714
+716,Kittan Bachika,715
+717,Asuka Langley Souryuu,716
+718,Hinoto,717
+719,Ryuukotsusei,718
+720,Mari Tomita,719
+721,Ken Robbins,720
+722,Misao Kuba,721
+723,Juubei Kakei,722
+724,Kamyu,723
+725,Aoba Tsuzaki,724
+726,Yuzu Kurosaki,725
+727,Kaori Aso,726
+728,Akira Otobe,727
+729,Sefuru,728
+730,Tsunade,729
+731,Yukino,730
+732,Zouichi Kanoe,731
+733,Ayano Fujikawa,732
+734,Bunshichi Tawara,733
+735,Rakka,734
+736,Kankurou Nishiyama,735
+737,Andrew Waldfeld,736
+738,Dr. Uirou,737
+739,Rina Tachibana,738
+740,Lamba Lu,739
+741,Yasushi Takagi,740
+742,Laplace no Ma,741
+743,Strahl Tachimiya III,742
+744,Tsugumi Shibata,743
+745,Hana,744
+746,Akito Tenkawa,745
+747,Schuldig,746
+748,Haruna Nagashima,747
+749,Nue,748
+750,Shuuhei Chiaki,749
+751,Misty Brown,750
+752,Kaoru Yamazaki,751
+753, Yoshioka,752
+754,Karei Hirosaki,753
+755,Takuma Kaburaki,754
+756,Sae Kayama,755
+757,Senbei Norimaki,756
+758,Shizuru Viola,757
+759,Maya Ibuki,758
+760,Minagi Toono,759
+761,Tadahiro Amatsu,760
+762,Kyouko Mogami,761
+763,Guts,762
+764,Iemon Tamiya,763
+765,Souichirou Kuzuki,764
+766,Reito Kanzaki,765
+767,Zashiki-warashi,766
+768,Ace Portgas D.,767
+769,Ukyo Kuonji,768
+770,Lucy Maria Misora,769
+771,Shouka Kou,770
+772,Takeshi Saehara,771
+773,Cécile Croomy,772
+774,Teillagory,773
+775,Tamaki Suou,774
+776,Goten Son,775
+777,Yuuka Izumi,776
+778,Seto Kaiba,777
+779,Rie Kakinoki,778
+780,Hiroyoshi Asou,779
+781,Ryouta Satou,780
+782,Bra,781
+783,Professor Kakuzawa,782
+784,Yusura,783
+785,Jaga Batta,784
+786,Toraji Shiba,785
+787,Tina Lothar,786
+788,Shidoh,787
+789,Nanae Fujieda,788
+790,Kano Miyazawa,789
+791,Reiko Katakura,790
+792,Yuno,791
+793,Yuuhi Aogiri,792
+794,Mylene Hoffman,793
+795,Uma,794
+796,Kazumi Takiura,795
+797,Kobayashi,796
+798,Neviril,797
+799,Dominic Sorel,798
+800,Nathan Mahler,799
+801,Alexander O. Howell,800
+802,Gora,801
+803,Sergay Wáng,802
+804,Lucia Nahashi,803
+805,Zeno Zoldyck,804
+806,Undine,805
+807,Keroro,806
+808,Misty Cornwell,807
+809,Ayaka Hatori,808
+810,Mokona Modoki,809
+811,Sunao Konoe,810
+812,Nagi Daí Artai,811
+813,Masaru Daimon,812
+814,Rosetta Passel,813
+815,Mayuko Kamikawa,814
+816,Katz Kobayashi,815
+817,Manaka Kisaragi,816
+818,Barbarois,817
+819,William B. Baxter,818
+820,Kimie Sugawara,819
+821,Kunihiro Suizenji,820
+822,Sydonay,821
+823,Touko Matsudaira,822
+824,R. Dorothy Wayneright,823
+825,Kikyou,824
+826,Shin,825
+827,Shimon Nagareyama,826
+828,Thomas Blake Glover,827
+829,Fuuma Monou,828
+830,Rio,829
+831,Yuka,830
+832,Suguru Misato,831
+833,Aston Collins,832
+834,Oscha,833
+835,Newgate Edward,834
+836,Sai Fujiwara no,835
+837,Takeya Ikuhara,836
+838,Illumi Zoldyck,837
+839,Sasame,838
+840,Zazie Rainyday,839
+841,Asuna Kagurazaka,840
+842,Coco,841
+843,Carol Casull,842
+844,Atsushi Ootani,843
+845,Kazuma Narusawa,844
+846,Hayato Gokudera,845
+847,Yurika Sasaki,846
+848,Kyouhei Tachibana,847
+849,Hisami Hishiishi,848
+850,Komiyan III,849
+851,Chikane Himemiya,850
+852,Aya Natsume,851
+853,Eichi Sakurai,852
+854,Nanami Kanroji,853
+855,Len Tsukimori,854
+856,Hao Asakura,855
+857,Miyuki Rokujou,856
+858,Pilaf,857
+859,Kenji Harima,858
+860,Noi Kasahara,859
+861,Tenmoku Ikko,860
+862,Shinji Hikari,861
+863,Lancelot,862
+864,Oboro Iga,863
+865,Kaolla Su,864
+866,Toshitsugu Fujiwara no,865
+867,Nono,866
+868,Soujirou Izumi,867
+869,Erasa,868
+870,Keith Anyan,869
+871,Alyssa Searrs,870
+872,Sakisaka,871
+873,Kazutaka Muraki,872
+874,Rose Sheedy,873
+875,Kazuto Sakuma,874
+876,Alviss,875
+877,Yuu Ominae,876
+878,Leo,877
+879,Zed,878
+880,Ikuto Touhouin,879
+881,Hina Kamishiro,880
+882,Hiro Kunimi,881
+883,Guy Shishiou,882
+884,Apachai Hopachai,883
+885,Mirai Yashima,884
+886,Nobue Itou,885
+887,Kahoko Hino,886
+888,Jingoro Amayo,887
+889,Hayato Akaba,888
+890,Komugi Nakahara,889
+891,Karina,890
+892,Winia Chester,891
+893,Shiro Tokita,892
+894,Éclair,893
+895,Robès Redondo,894
+896,King of Midland,895
+897,Makoto Isshiki,896
+898,Kanako Oono,897
+899,Kayo,898
+900,Hiromu Shinbo,899
+901,Bobobo-bo Bo-bobo,900
+902,Giga,901
+903,Micky Simon,902
+904,Emthatt Chen,903
+905,Buyon,904
+906,Jonah Matsuka,905
+907,Steyr,906
+908,Ayu Tsukimiya,907
+909,Maria Momoe,908
+910,Shana,909
+911,Nagi Kirima,910
+912,Michiru Kaiou,911
+913,Sayaka Hozumi,912
+914,Macquarie Thompson,913
+915,Minamo Katsura,914
+916,Togusa,915
+917,Mayura Daidouji,916
+918,Seiichiro Aoki,917
+919,Noein,918
+920,Conan,919
+921,Candice,920
+922,Yoshitaka Ichinomiya,921
+923,Takaki Toono,922
+924,Dhianeila Y Leisha Altoria Ol Yunos,923
+925,Takurou Senba,924
+926,Aki Ross,925
+927,Jun Watarase,926
+928,Akira Kamio,927
+929,Arika Yumemiya,928
+930,Creed Diskenth,929
+931,Sawa Konishi,930
+932,Motomi Minamoto no,931
+933,Daichi Misawa,932
+934,Takuto Iwai,933
+935,Matsuri Honjou,934
+936,Borgoff Marcus,935
+937,The Young Girl,936
+938,Hideaki Asaba,937
+939,Lukan,938
+940,Mirei Shizuoka,939
+941,Gladys Smithson,940
+942,Shino Akai,941
+943,I-Pin,942
+944,Akane Soir,943
+945,Amelia Wil Tesla Saillune,944
+946,Chun-Lang,945
+947,Kazuki Oogami,946
+948,Manabu Yukimitsu,947
+949,Kiyomi Takada,948
+950,Asato Tsuzuki,949
+951,Kairi Okayasu,950
+952,Tusukuru,951
+953,Moronobu Hishikawa,952
+954,Osmond,953
+955,Myouga,954
+956,Shirou Watari,955
+957,Hikaru Minamoto,956
+958,Angel Rosewater,957
+959,Kaede Nonohara,958
+960,Naota Nandaba,959
+961,Mikoto,960
+962,Naka Kaburagi,961
+963,Akiho Sudou,962
+964,Gaston,963
+965,Kakuzu,964
+966,Takumi Hayami,965
+967,Tazusa Sakurano,966
+968,Miwako Sakurada,967
+969,Terry Sanders Jr.,968
+970,Lowe Guele,969
+971,Wreathlit Noel,970
+972,Swena Dalton,971
+973,Kouji,972
+974,Kiba,973
+975,Ryu Jose,974
+976,Orsay,975
+977,Hachigen Ushouda,976
+978,Saito,977
+979,Chi-Chi,978
+980,Seishirou Klaus,979
+981,Naozumi Sudou,980
+982,Lu Sheng Mao,981
+983,Stellar Loussier,982
+984,Magno Vivan,983
+985,Kei Kurono,984
+986,Gokuu Son,985
+987,Masaru Aoki,986
+988,Sakuya Kira,987
+989,Shoutarou Kaneda,988
+990,Samon Takamizawa,989
+991,Lemmy Miyauchi,990
+992,Aroe,991
+993,Himiko,992
+994,Fuu Kasumi,993
+995,Suigintou,994
+996,Shirou Doumaru,995
+997,Assistant,996
+998,Kouyuu Li,997
+999,Apricot Sakuraba,998
+1000,Basque Grand,999
+1001,Sophie Hatter,1000
+1002,Miranda Lotto,1001
+1003,Shigeki Kobayakawa,1002
+1004,Guragief,1003
+1005,Dias Ragu,1004
+1006,Deunan Knute,1005
+1007,Lewis,1006
+1008,Umi Ryuuzaki,1007
+1009,Mikako Kouda,1008
+1010,Shougen Kazamachi,1009
+1011,Mao,1010
+1012,Makoto Hyuuga,1011
+1013,Aoi Sakuraba,1012
+1014,Sinistra,1013
+1015,Irène,1014
+1016,Souseiseki,1015
+1017,Narumi Kure,1016
+1018,Fumika Narutaki,1017
+1019,Hikari,1018
+1020,Kaimu,1019
+1021,Anita King,1020
+1022,Tsukasa Nishino,1021
+1023,Pu-chan,1022
+1024,Takashi Waku,1023
+1025,Shiho Nagaoka,1024
+1026,Sae,1025
+1027,Gyoubu Kasumi,1026
+1028,Takeo Tsurumaru,1027
+1029,Kouya Sakagami,1028
+1030,Chiyo's Father,1029
+1031,Cloud Strife,1030
+1032,Khamsin Nbh'w,1031
+1033,Asako Tsukishima,1032
+1034,Riful,1033
+1035,Isami Nishimura,1034
+1036,Luffy Monkey D.,1035
+1037,Hideyuki Makimura,1036
+1038,Misato Katsuragi,1037
+1039,Joker,1038
+1040,Maze,1039
+1041,Ralph Grazer,1040
+1042,Riku Miyagusuku,1041
+1043,Lirio,1042
+1044,Lucy,1043
+1045,Kintarou Arisugawa,1044
+1046,Himeka Kujou,1045
+1047,Flay Allster,1046
+1048,Yoshinoya,1047
+1049,Moto Tonomura,1048
+1050,Nanami Konoe,1049
+1051,Tama,1050
+1052,Louis XV,1051
+1053,Captain Herlock,1052
+1054,Bee,1053
+1055,Kazuma Souma,1054
+1056,Iku Yuuki,1055
+1057,Iolaous Oz Mehelim,1056
+1058,Joel Goldschmidt,1057
+1059,Tsutako Takeshima,1058
+1060,Izumi Rio,1059
+1061,Sophia Forrester,1060
+1062,Jouji Gouda,1061
+1063,Daisuke Jigen,1062
+1064,Yurika Doujima,1063
+1065,Harry Ord,1064
+1066,Straight Cougar,1065
+1067,Yuki Fukazawa,1066
+1068,Sora Hashiba,1067
+1069,Haruie Kakizaki,1068
+1070,Shun Andromeda,1069
+1071,Takenaga Oda,1070
+1072,Asuka Sugo,1071
+1073,C.T. Smith,1072
+1074,Haine Rammsteiner,1073
+1075,Keiko Yukimura,1074
+1076, Okabe,1075
+1077,Minoru Shiraishi,1076
+1078,Momoko Ichihara,1077
+1079,Milly Ashford,1078
+1080,Saeko Nogami,1079
+1081,Hinaru,1080
+1082,Kanzou Mogi,1081
+1083,Akira Hashimoto,1082
+1084,Junichi Asakura,1083
+1085,Jan Valentine,1084
+1086,Youko Nakajima,1085
+1087,Takefumi Tonami,1086
+1088,Senri Narumiya,1087
+1089,Margery Daw,1088
+1090,Myouun Hirohiko Kabane,1089
+1091,Kyuu Renjo,1090
+1092,Mai,1091
+1093,Yoshiyuki Kojima,1092
+1094,Eutus,1093
+1095,Naru Narusegawa,1094
+1096,Dita,1095
+1097,Kimihiro Watanuki,1096
+1098,Helena von Bähbem,1097
+1099,Byakuya Kuchiki,1098
+1100,Perserte Yugiri,1099
+1101,Subaru,1100
+1102,Rousai Azuki,1101
+1103,Lal'C Melk Mark,1102
+1104,Yumiko Takagi,1103
+1105,Adam Wong,1104
+1106,Katana,1105
+1107,Precis F Neumann,1106
+1108,Menoumaru Hyouga,1107
+1109,Kafuka Fuura,1108
+1110,Belial,1109
+1111,Mamiko Kuri,1110
+1112,Ichino Yanagida,1111
+1113,Johnny Ryuusei,1112
+1114,Yamada,1113
+1115,Kira,1114
+1116,Meroko Yui,1115
+1117,Keisaku Satou,1116
+1118,Kanon Seena,1117
+1119,Gustav St. Germain,1118
+1120,Rieko Yamato,1119
+1121,Fia Gross,1120
+1122,Kouchin,1121
+1123,Edward Hamilton,1122
+1124,Fuuko Kirisawa,1123
+1125,Serika Kurusugawa,1124
+1126,Ines Fressange,1125
+1127,Sakura Kinomoto,1126
+1128,Il Palazzo,1127
+1129,Kimimaro,1128
+1130,Michael Roa Valdamjong,1129
+1131,Sven Vollfied,1130
+1132,Nagi Homura,1131
+1133,Daisya Barry,1132
+1134,Haruhi Kamisaka,1133
+1135,Hiro Iokawa,1134
+1136,Maachi Hisakawa,1135
+1137,Lucia Nanami,1136
+1138,Akisame Koetsuji,1137
+1139,Takami Komoda,1138
+1140,Nanako Kuroi,1139
+1141,Kurei,1140
+1142,Skuld,1141
+1143,Greed,1142
+1144,Lucifer,1143
+1145,Yuugi Mutou,1144
+1146,Kaede,1145
+1147,Aiko Tokosumi,1146
+1148,Hayate Yagami,1147
+1149,Eika Ichijou,1148
+1150,Nina Wáng,1149
+1151,Tiamat,1150
+1152,Crim,1151
+1153,Utamaru,1152
+1154,Meredy,1153
+1155,Media,1154
+1156,Ladd Russo,1155
+1157,Otoha Kohinata,1156
+1158,Totoro,1157
+1159,Kaguya Sumeragi,1158
+1160,Ken Matsushiro,1159
+1161,Kamina,1160
+1162,Walter C. Dornez,1161
+1163,Rem Saverem,1162
+1164,Lavie Head,1163
+1165,Miko Jinguuji,1164
+1166,Mana Ishizuki,1165
+1167,Kei Takanashi,1166
+1168,Touta Matsuda,1167
+1169,Jinzouningen 8-gou,1168
+1170,Kizuna Hyuuga,1169
+1171,Saizou Kirigakure,1170
+1172,Miho Karasuma,1171
+1173,With,1172
+1174,Yuzuha,1173
+1175,Silvia de Alisia,1174
+1176,Xecty Ein,1175
+1177, Kaseta,1176
+1178,Torataro Shima,1177
+1179,Basil,1178
+1180,Shino Aburame,1179
+1181,Kenji Himura,1180
+1182,Train Heartnet,1181
+1183,Oboro,1182
+1184,Celine Jules,1183
+1185,Shinji Matou,1184
+1186,Mana Uraga,1185
+1187,Kewell Soresi,1186
+1188,Shigeru Kanmuri,1187
+1189,Tweedledee,1188
+1190,Eri Sawachika,1189
+1191,Reiko Oota,1190
+1192,André Grandier,1191
+1193,Musashi Miyamoto,1192
+1194,Taira Hinoto,1193
+1195,Alfons Heiderich,1194
+1196,Azmaria Hendric,1195
+1197,Ino Yamanaka,1196
+1198,Hachisuke Takamizo,1197
+1199,Dokuro Mitsukai,1198
+1200,Rad,1199
+1201,Atsuro Kiryuu,1200
+1202,Sarah McDougal,1201
+1203,Futaba Kutsuki,1202
+1204,Kouji Shinomiya,1203
+1205,L.A.,1204
+1206,Yui Narumi,1205
+1207,Yuki Souma,1206
+1208,Maki Aikawa,1207
+1209,Kaoru Awayuki,1208
+1210,Yukito Kunisaki,1209
+1211,Jun Fudou,1210
+1212,Kurumu Kurono,1211
+1213,Gudrif,1212
+1214,Sakura,1213
+1215,Hyouma Muroga,1214
+1216,Tanda,1215
+1217,Roujuurou Otoribashi,1216
+1218,Refill Sage,1217
+1219,Illyasviel von Einzbern,1218
+1220,Momomi Kiyashiki,1219
+1221,Soujirou Seta,1220
+1222,Sarara,1221
+1223,Naomichi Yamada,1222
+1224,Emilia,1223
+1225,Gateau Mocha,1224
+1226,Tier Harribel,1225
+1227,Astharoshe Aslan,1226
+1228,Tohma Seguchi,1227
+1229,Cytomander,1228
+1230,Dio Brando,1229
+1231,Noelle,1230
+1232,Huang,1231
+1233,Antonio,1232
+1234,Elenore Baker,1233
+1235,Shichiroji,1234
+1236,Tubalcain Alhambra,1235
+1237,Nadeshiko Yaeno,1236
+1238,Kaori Izumi,1237
+1239,Sara Gallagher,1238
+1240,Uruno,1239
+1241,Ryuuya,1240
+1242,Yusuke Kayama,1241
+1243,Ashton Anchors,1242
+1244,Fujiko Mine,1243
+1245,Teru Mikami,1244
+1246,Morihito Inugami,1245
+1247,Minato Namikaze,1246
+1248,Yousuke Kirie,1247
+1249,Yuuki Tokugawa,1248
+1250,Kureha Mibu,1249
+1251,Jerid Messa,1250
+1252,Zagi Fenrir,1251
+1253,Shinichirou Tamaki,1252
+1254,Marron Glace,1253
+1255,Honoka Sakurai,1254
+1256,Ikkaku Madarame,1255
+1257,Satoshi Umino,1256
+1258,Kazuhiko Amamiya,1257
+1259,Sir Isaac Cavendish,1258
+1260,Lee Linho,1259
+1261,Viral,1260
+1262,Akkuman,1261
+1263,Sae Sawanoguchi,1262
+1264,Tsubaki Sakura,1263
+1265,Hamtarou,1264
+1266,Yukinari Sasaki,1265
+1267,Anissina von Karbelnikoff,1266
+1268,Tsukasa Hiiragi,1267
+1269,Briareos Hecantochires,1268
+1270,Kazumi Amano,1269
+1271,Aka Onda,1270
+1272,Haruka Fukagawa,1271
+1273,Kareha,1272
+1274,Takuya Kanbara,1273
+1275,Mone,1274
+1276,Tetsuo Shima,1275
+1277,Megumi Momono,1276
+1278,Dr. Shamal,1277
+1279,Nakahito Kagura,1278
+1280,Kinu Kanisawa,1279
+1281,Kyoko Okonogi,1280
+1282,Hisoka Morow,1281
+1283,Mitsuru Ashikawa,1282
+1284,Kooji,1283
+1285,Matake Ogata,1284
+1286,Ryuusuke Yamino,1285
+1287,Heinkel Wolfe,1286
+1288,Matsuri Sakuragi,1287
+1289,Miki Kaoru,1288
+1290,Gokuu Jr. Son,1289
+1291,Tetsushi Kaji,1290
+1292,Aika S. Granzchesta,1291
+1293,Kiki Rosita,1292
+1294,Tiffa Adill,1293
+1295,Natsumi Hirakawa,1294
+1296,Doflamingo Donquixote,1295
+1297,Leorio Paladiknight,1296
+1298,Edrad Liones,1297
+1299,Pippin,1298
+1300,Albert Chamomile,1299
+1301,Takashi Ryuugasaki,1300
+1302,Yuuka Kiryuu,1301
+1303,Ruka Souen,1302
+1304,Kihel Heim,1303
+1305,Chiriri,1304
+1306,Shinichiro Isumi,1305
+1307,Aya Mikage,1306
+1308,Dorothy,1307
+1309,Ayano Kannagi,1308
+1310,Fuyu Kanoe,1309
+1311,Kokoro Tokunaga,1310
+1312,Lou Lupus,1311
+1313,Kai Shiden,1312
+1314,Misha,1313
+1315,Ricardo,1314
+1316,Kanoe,1315
+1317,Orpherus Fürst von Marmelade Nahe Görz,1316
+1318,Seiya Pegasus,1317
+1319,Dominura,1318
+1320,Carol,1319
+1321,Naruto Uzumaki,1320
+1322,Akatsuki Kain,1321
+1323,Tarou Sekiutsu,1322
+1324,Yuta Kirishima,1323
+1325,Shaoran Li,1324
+1326,Auel Neider,1325
+1327,Farah Oersted,1326
+1328,Jimsy,1327
+1329,Lia de Beaumont,1328
+1330,Kururu,1329
+1331,Shounen Bat,1330
+1332,Sei,1331
+1333,Kazuma Kuwabara,1332
+1334,Kohane Tsuyuri,1333
+1335,Nia,1334
+1336,Shigure Takimi,1335
+1337,Sunako Nakahara,1336
+1338,Bill Wilcox,1337
+1339,Shizuka Doumeki,1338
+1340,Yoshitaka Nakabayashi,1339
+1341,Haruhiko Uchiyama,1340
+1342,Shunsui Jirou Sakuranosuke Kyouraku,1341
+1343,Hayate,1342
+1344,Maho Minami,1343
+1345,Ayame Souma,1344
+1346,Gauron,1345
+1347,Akesato,1346
+1348,Hiromi Go,1347
+1349,Szayel Aporro Grantz,1348
+1350,Tetsu,1349
+1351,Morio Osanai,1350
+1352,Farfarello,1351
+1353,Shinobu Ousaki,1352
+1354,Nausicaä,1353
+1355,Hiyono Yuizaki,1354
+1356,Konan,1355
+1357,Yuuichi Kirisaki,1356
+1358,Yuuki Asano,1357
+1359,Dauf,1358
+1360,Ayumu Narumi,1359
+1361,Ahiru Arima,1360
+1362,Jiji,1361
+1363,Andreas Darlton,1362
+1364,Sayo Aisaka,1363
+1365,Genyou Kouso,1364
+1366,Lady,1365
+1367,Lord Yupa,1366
+1368,Yui Minamito,1367
+1369,Hibari Kusunogi,1368
+1370,Hikari Yagami,1369
+1371,Jun Ushiro,1370
+1372,Mitsuki Sawatari,1371
+1373,Kirakishou,1372
+1374,Makoto Itou,1373
+1375,Kai Miyagusuku,1374
+1376,Gal,1375
+1377,Heine Westenfluss,1376
+1378,Yuzu Hieda,1377
+1379,Binchou-tan,1378
+1380,Touga Kiryuu,1379
+1381,Sevothtarte,1380
+1382,Allen Walker,1381
+1383,Nate River,1382
+1384,Chagum,1383
+1385,Tonkatsu,1384
+1386,Kakashi Hatake,1385
+1387,Havoc,1386
+1388,Gerard Villefort,1387
+1389,Paraietta,1388
+1390,Shampoo,1389
+1391,Crawd C. Kenni,1390
+1392,Onashia,1391
+1393,Yamcha,1392
+1394,Shichimi,1393
+1395,Jin,1394
+1396,Ginga Nakajima,1395
+1397,Rokurou Okajima,1396
+1398,Hibiki Tokai,1397
+1399,Ururu Tsumugiya,1398
+1400,Tamako Harakawa,1399
+1401,Naoyuki Asaba,1400
+1402,Shiro Takaoji,1401
+1403,Hikari Konohana,1402
+1404,Karin Kurosaki,1403
+1405,Ryuuken Ishida,1404
+1406,Daikichi Komusubi,1405
+1407,Akane Suzumiya,1406
+1408,Yuka Kamitsuki,1407
+1409,Hajime Shibata,1408
+1410,Maria Shin,1409
+1411,Sanosuke Harada,1410
+1412,Mei Kusakabe,1411
+1413,Nancy Makuhari,1412
+1414,Chikaru Minamoto,1413
+1415,Sanosuke Sagara,1414
+1416,Birdy Cephon Altera,1415
+1417,Mitsume,1416
+1418,Alyssa,1417
+1419,Gawl Kudo,1418
+1420,Yorito Morimiya,1419
+1421,Sumire Iwaya,1420
+1422,Ceres,1421
+1423,Kirika Karasuma,1422
+1424,Lumen,1423
+1425,San,1424
+1426,Yuu Gotou,1425
+1427,Chika Koizumi,1426
+1428,Hakugen Rikuson,1427
+1429,Akuram,1428
+1430,Colette Brunel,1429
+1431,Lin Koujo,1430
+1432,Chihaya Yamase,1431
+1433,Shouten Koma no,1432
+1434,Caster,1433
+1435,Kanae Sumida,1434
+1436,Togo Arai,1435
+1437,Tooru Kouno,1436
+1438,Melissa Mao,1437
+1439,Rude,1438
+1440,Koyomi Mizuhara,1439
+1441,Sakura Utsugi,1440
+1442,Yuuichi Aizawa,1441
+1443,Suzaku,1442
+1444,Obito Uchiha,1443
+1445,Mach Windy,1444
+1446,Nobuo Terashima,1445
+1447,Chika Akatsuki,1446
+1448,Karinka,1447
+1449,Gai Daigoji,1448
+1450,Natsuo Sagan,1449
+1451,Alita Castilia Arago Forland,1450
+1452,Kanta Mizuno,1451
+1453,Elwyn,1452
+1454,Kotarou Mochizuki,1453
+1455,Kiriaki,1454
+1456,Sora Naegino,1455
+1457,Kiri Komori,1456
+1458,Hayato Kazami,1457
+1459,Lili Stecchin,1458
+1460,Nana Shirakawa,1459
+1461,Shin Sawada,1460
+1462,Yasuchika Haninozuka,1461
+1463,Kyou Mibu,1462
+1464,Ryujiro Sasaki,1463
+1465,Chobi,1464
+1466,Mashura,1465
+1467,Rachel Benning,1466
+1468,Forte Stollen,1467
+1469,Haruko Kamio,1468
+1470,Heiji Hattori,1469
+1471,Gates,1470
+1472,Bear,1471
+1473,Yakumo Shindou,1472
+1474,Shouryuu,1473
+1475,Simon,1474
+1476,Isshin Kurosaki,1475
+1477,Lambo,1476
+1478,Kagome Higurashi,1477
+1479,Yuma Tonami,1478
+1480,Yayoi Shioiri,1479
+1481,Ninja Ninja,1480
+1482,Yuuko Amasawa,1481
+1483,Alfred Izuruha,1482
+1484,Dusty Attenborough,1483
+1485,Olivier Mira Armstrong,1484
+1486,Ehrlich von Vandembagu,1485
+1487,Loran Cehack,1486
+1488,Takeshi Nakazato,1487
+1489,Bunta Ogura,1488
+1490,Keith,1489
+1491,Nishu Mizunoe,1490
+1492,Kagome Byakudan,1491
+1493,Kosaku Tokita,1492
+1494,Primula,1493
+1495,Takuma Ichijou,1494
+1496,Kuyou Senjou,1495
+1497,Lenalee Lee,1496
+1498,Alicia Florence,1497
+1499,Nuriko,1498
+1500,Kana,1499
+1501,Ichiro,1500
+1502,Charlotte Elbourne,1501
+1503,Klarth F. Lester,1502
+1504,Roy Mustang,1503
+1505,Hiroko Kageyama,1504
+1506,Subaru Date,1505
+1507,Kirimi Nekozawa,1506
+1508,Souichirou Arima,1507
+1509,Chopper Tony Tony,1508
+1510,Bel Peol,1509
+1511,Shanks,1510
+1512,Anthy Himemiya,1511
+1513,Joshua Lundgren,1512
+1514,Mannen,1513
+1515,Sharpner,1514
+1516,Kimihiro Tsutsui,1515
+1517,Masaki Edo,1516
+1518,Tyranno Kenzan,1517
+1519,Karasu,1518
+1520,Eri Daimon,1519
+1521,Johan Tsang,1520
+1522,Yutaka Tamaru,1521
+1523,Masakazu Tougou,1522
+1524,Kaori,1523
+1525,Eri Ninamori,1524
+1526,Kanako Kasugazaki,1525
+1527,Hokuto Sumeragi,1526
+1528,Vanessa Ibert,1527
+1529,November 11,1528
+1530,Wakkun,1529
+1531,Kouga,1530
+1532,Takehiko Henmi,1531
+1533,Reno,1532
+1534,Mime Benetnasch,1533
+1535,Toshimi Konakawa,1534
+1536,Optimus Prime,1535
+1537,Legato Bluesummers,1536
+1538,Narugami,1537
+1539,Kazuma Momota,1538
+1540,Shirou Emiya,1539
+1541,Minato Haruka,1540
+1542,Kouichi Terao,1541
+1543,Jinzouningen 15-gou,1542
+1544,Van Fanel,1543
+1545,Bianchi,1544
+1546,Ein,1545
+1547,Tao Pai Pai,1546
+1548,Ichise,1547
+1549,Koyori Ishizuki,1548
+1550,Yuki Nagato,1549
+1551,Yuu Sakurano,1550
+1552,Guy Might,1551
+1553,Kaname Tousen,1552
+1554,Towa no Shirube,1553
+1555,Darth,1554
+1556,Miyuki Sakura,1555
+1557,Junpei Shibayama,1556
+1558,Mayu Tamano,1557
+1559,Bunta Marui,1558
+1560,Mizuho Amane,1559
+1561,Sora Takenouchi,1560
+1562,Roger Smith,1561
+1563,Kiko Kayanuma,1562
+1564,Naomi Armitage,1563
+1565,Deidara,1564
+1566,Shiyu Shoukatsukin,1565
+1567,Vivio,1566
+1568,Maron Kusakabe,1567
+1569,Asa Shigure,1568
+1570,Asako Toudou,1569
+1571,Takamichi Fujiwara no,1570
+1572,Yuuko Asaba,1571
+1573,Spike Spiegel,1572
+1574,Misaki Nakahara,1573
+1575,Joutarou Kuujou,1574
+1576,Yukimura Sanada,1575
+1577,Meisuke Nueno,1576
+1578,Kuroudo Akabane,1577
+1579,Tsubasa Yamabuki,1578
+1580,Nadeshiko Benibara,1579
+1581,Yuffie Kisaragi,1580
+1582,Gendou Ikari,1581
+1583,Louise Françoise Le Blanc de La Vallière,1582
+1584,Tatsuya Asagiri,1583
+1585,Akito Souma,1584
+1586,Shinku,1585
+1587,Kagami Hiiragi,1586
+1588,Rima Tooya,1587
+1589,Corona,1588
+1590,Lisa Yadoumaru,1589
+1591,Sarah Dupont,1590
+1592,Rita Sior,1591
+1593,Risa Fukuyama,1592
+1594,Yomiko Readman,1593
+1595,Lala Gonzalez,1594
+1596,Aki Ayamatsu,1595
+1597,John Smith,1596
+1598,Aki Mikage,1597
+1599,Tomoo,1598
+1600,Mai Tokiha,1599
+1601,Tetsumasa Amino,1600
+1602,Josak Gurrier,1601
+1603,Chichiri,1602
+1604,Takumi Mayama,1603
+1605,Kazuya Shibuya,1604
+1606,Yzak Jule,1605
+1607,Tomi-Hime,1606
+1608,Toutousai,1607
+1609,Shinn Asuka,1608
+1610,Minami Hirano,1609
+1611,Fuuko Omuro,1610
+1612,Joel Goldschmidt VI,1611
+1613,Dr. Briefs,1612
+1614,Aria,1613
+1615,Sayaka Towa,1614
+1616,Ritsuka Aoyagi,1615
+1617,Altena,1616
+1618,Lunar Edomae,1617
+1619,Omi Tsukiyono,1618
+1620, Lupin III,1619
+1621,Heikichi Nakao,1620
+1622,Yuna Miyama,1621
+1623,Nemu Kurotsuchi,1622
+1624,Souma Oogami,1623
+1625,Suzu,1624
+1626,Goshinki,1625
+1627,Taiin,1626
+1628,Tsukiko Sagi,1627
+1629,Kupo,1628
+1630,Masaharu Ogata,1629
+1631,Akio Ootori,1630
+1632,Takashi Katsuragi,1631
+1633,Sayoko Shinozaki,1632
+1634,Usopp,1633
+1635,Takato Matsuda,1634
+1636,Benimaru,1635
+1637,Ryuusuke Minami,1636
+1638,Evangeline Athanasia Katherine McDowell,1637
+1639,Spopovitch,1638
+1640,Kyousuke Higuchi,1639
+1641,Chiaki Mamiya,1640
+1642,Nina Sakura,1641
+1643,Keiichi Maebara,1642
+1644,Neji Hyuuga,1643
+1645,Yukari Hayasaka,1644
+1646,Mirette,1645
+1647,Kei Katou,1646
+1648,Yorihisa Minamoto no,1647
+1649,Maria,1648
+1650,Dietrich von Lohengrin,1649
+1651,Sango Himeyuri,1650
+1652,Mayune Awayuki,1651
+1653,Tendou Kodzunu,1652
+1654,Marchosias,1653
+1655,Anna Kurauchi,1654
+1656,Shingo Suwa,1655
+1657,Cz,1656
+1658,Ranmaru Morii,1657
+1659,Kenzou Honda,1658
+1660,Duo,1659
+1661,Sleggar Law,1660
+1662,Tsubomi Okuwaka,1661
+1663,Gin Ichimaru,1662
+1664,Suzu Sakuma,1663
+1665,Chisame Hasegawa,1664
+1666,Jean-Jerome Jorge,1665
+1667,Nayuki Minase,1666
+1668,Hiro Souma,1667
+1669,Yoruichi Shihouin,1668
+1670,Sizer,1669
+1671,Hugh,1670
+1672,Noriyasu Seta,1671
+1673,Ouka,1672
+1674,Tabitha,1673
+1675,Bocca Serenade,1674
+1676,Robert Haydn,1675
+1677,Amshel Goldsmith,1676
+1678,Yun,1677
+1679,Kobako,1678
+1680,Reborn,1679
+1681,Susumu Yamazaki,1680
+1682,Akira Maeda,1681
+1683,Major,1682
+1684,Chouji Akimichi,1683
+1685,Jiraiya,1684
+1686,Akari Kamigishi,1685
+1687,Wendy Earhart,1686
+1688,Masao Ichinokura,1687
+1689,Hagumi Hanamoto,1688
+1690,Himawari Kunogi,1689
+1691,Rio Takeuchi,1690
+1692,Grigori,1691
+1693,Renbart Psyche,1692
+1694,Matthieu,1693
+1695,Souya Tougou,1694
+1696,Millions Knives,1695
+1697,Mashira,1696
+1698,Millie Nocturne,1697
+1699,Najimi Osana,1698
+1700,Kikuri,1699
+1701,Yoji Suganuma,1700
+1702,Hajime Arakawa,1701
+1703,Jean Croce,1702
+1704,Azusa Horizaki,1703
+1705,Satsuki Yumizuka,1704
+1706,Eda,1705
+1707,Haruka Kaminogi,1706
+1708,Lelouch Lamperouge,1707
+1709,Suguru Kinniku,1708
+1710,Pain,1709
+1711,Sonic the Hedgehog,1710
+1712,Kusakabe,1711
+1713,Eisen,1712
+1714,Ion Fortuna,1713
+1715,Akane Aikawa,1714
+1716,Kyou Sogoru,1715
+1717,Raoul Château-Renaud,1716
+1718,Monad Proxy,1717
+1719,Maiku Kamishiro,1718
+1720,Sasuke,1719
+1721,Mikan Sakura,1720
+1722,Francesco di Medici,1721
+1723,Ren Mihashi,1722
+1724,Robert Beauchamp,1723
+1725,Yukio Haibara,1724
+1726,Giran,1725
+1727,Pisto Shaz XI,1726
+1728,Ayato Kamina,1727
+1729,Yuui,1728
+1730,Toshimaro Yoshida,1729
+1731,Reiichirou Shiba,1730
+1732,Yukiji Katsura,1731
+1733,Kagerou,1732
+1734,Gennosuke Kouga,1733
+1735,Touda,1734
+1736,Kaoru Kaidou,1735
+1737,Oreldo,1736
+1738,Mion Sonozaki,1737
+1739,Kaoru Hitachiin,1738
+1740,Carmen 99,1739
+1741,Herba,1740
+1742,Koji Ueno,1741
+1743,Reiji,1742
+1744,Haseo,1743
+1745,Hotaru Tomoe,1744
+1746,Cell,1745
+1747,Ami Matsuzaki,1746
+1748,Viola,1747
+1749,Taikoubou,1748
+1750,Alain de Soisson,1749
+1751,Yasutsugu Abe no,1750
+1752,Yuzuru Suou,1751
+1753,Nagisa Sawa,1752
+1754,Liliane,1753
+1755,Sarah,1754
+1756,Rodin Sior,1755
+1757,Caroline,1756
+1758,Hideaki Nakajima,1757
+1759,Akira Takano,1758
+1760,Saint Juste,1759
+1761,Kousuke Asazuki,1760
+1762,Pu'ar,1761
+1763,Shuuichi Shindou,1762
+1764,Yardio Voda Munagoul,1763
+1765,Manaka Komaki,1764
+1766,Shima Katase,1765
+1767,Kengo Mizumachi,1766
+1768,Assassin,1767
+1769,Tennosuke Tokoro,1768
+1770,Haruka Suzumiya,1769
+1771,Enrico Maxwell,1770
+1772,Lala-Ru,1771
+1773,Azusa Hinomori,1772
+1774,Mugen,1773
+1775,Isumi Saginomiya,1774
+1776,Masa,1775
+1777,Takeshi Noda,1776
+1778,Seita,1777
+1779,Road Kamelot,1778
+1780,Yue Ayase,1779
+1781,Tatsuya Kimura,1780
+1782,Cisca Kanzaki,1781
+1783,Guame,1782
+1784,Namiko Tsuki,1783
+1785,Ichiru Mishima,1784
+1786,Yukinojo Toyama,1785
+1787,Akane Higurashi,1786
+1788,Rangiku Matsumoto,1787
+1789,Alley Hisaka,1788
+1790,Yui Hongo,1789
+1791,Saint,1790
+1792,Karin Maaka,1791
+1793,Seijuurou Hiko,1792
+1794,Emma Sheen,1793
+1795,Haré,1794
+1796,Sara Ringwalt,1795
+1797,Touru Osaragi,1796
+1798,Deis,1797
+1799,Akiha Toono,1798
+1800,Kazuki Makabe,1799
+1801,Sephiroth,1800
+1802,Naoto Fuyumine,1801
+1803,Swin,1802
+1804,Nabuca,1803
+1805,Diethard Ried,1804
+1806,Kratos Aurion,1805
+1807,Hone Onna,1806
+1808,Quon Kisaragi,1807
+1809,Subaru Sumeragi,1808
+1810,Kyohei Doujima,1809
+1811,Sasante,1810
+1812,Ryouko Takamachi,1811
+1813,Chikusa Kakimoto,1812
+1814,Rei Kon,1813
+1815,Hanyuu,1814
+1816,Mayura Ichikawa,1815
+1817,Shou Tucker,1816
+1818,Midori Sugiura,1817
+1819,Mitsurugi Hanagata,1818
+1820,Mira Ackerman,1819
+1821,Kaori Kinjou,1820
+1822,Hydel Sior,1821
+1823,Kyon,1822
+1824,Shinobu Morita,1823
+1825,Nanami Kiryuu,1824
+1826,Chie Arai,1825
+1827,Vegeta,1826
+1828,Rain Mikamura,1827
+1829,Washuu Hakubi,1828
+1830,Yuji Kaido,1829
+1831,Tsume,1830
+1832,Suzu Kitamura,1831
+1833,Jean-Jacques Francis de Wardes,1832
+1834,Hayato Mikogami,1833
+1835,Joseph Glear,1834
+1836,Motoharu Yano,1835
+1837,Yayoi Takatsuki,1836
+1838,Agito Makishima,1837
+1839,Mika,1838
+1840,Barasuishou,1839
+1841,Megatron,1840
+1842,Koushaku Chouno,1841
+1843,Makoto Shishio,1842
+1844,Nataku,1843
+1845,Edward Wong Hau Pepelu Tivrusky IV,1844
+1846,Uraha,1845
+1847,Tomoyo Daidouji,1846
+1848,Chocolat Meilleure,1847
+1849,Seras Victoria,1848
+1850,Kazuma,1849
+1851,Riiko Izawa,1850
+1852,Alicia,1851
+1853,Yuuno Scrya,1852
+1854,Chiyo Mihama,1853
+1855,Barret Wallace,1854
+1856,Luppi Antenor,1855
+1857,Haru Miura,1856
+1858,Juliet Nao Zhang,1857
+1859,Aki,1858
+1860,Isaac Kitching,1859
+1861,Keele Zeibel,1860
+1862,Alia Liese,1861
+1863,Wataru Ozawa,1862
+1864,Mizuho Kusanagi,1863
+1865,Oolong,1864
+1866,Kabuto Yakushi,1865
+1867,Nozomu Itoshiki,1866
+1868,Ryuu Sasakura,1867
+1869,Ippo Makunouchi,1868
+1870,Bankotsu,1869
+1871,Mana Kamishiro,1870
+1872,Chuubou Sonken,1871
+1873,Rekka Hanabishi,1872
+1874,Justice,1873
+1875,Shura,1874
+1876,Rinslet Walker,1875
+1877,Haji,1876
+1878,Itsuki Midoriba,1877
+1879,Takeshi Takano,1878
+1880,Jordan Wilde,1879
+1881,Wolfgangina Lalla Getto,1880
+1882,Yu Minazuki,1881
+1883,Ganji Nishimoto,1882
+1884,Giroro,1883
+1885,Yamato Nakano,1884
+1886,Aion,1885
+1887,Miyako Inoue,1886
+1888,Anemone,1887
+1889,Maya Kamina,1888
+1890,Hilda,1889
+1891,Tamao Suzumi,1890
+1892,Dan Dastun,1891
+1893,Kanami Yuta,1892
+1894,Beneej Spoor,1893
+1895,Chii,1894
+1896,Christina Mackenzie,1895
+1897,Tsubasa Onodera,1896
+1898,Fuuka Narutaki,1897
+1899,Shiika Anmoto,1898
+1900,Pannus Tyrannus,1899
+1901,Kunimitsu Tezuka,1900
+1902,Haruto Sakuraba,1901
+1903,Koshi Rikdo,1902
+1904,Boo,1903
+1905,Claire Forrest,1904
+1906,Gracia Ul Naga Saillune,1905
+1907,Kuririn,1906
+1908,Tweedledum,1907
+1909,Fai,1908
+1910,Gene Starwind,1909
+1911,Lindy Harlaown,1910
+1912,Leon McNichol,1911
+1913,Katsushiro Okamoto,1912
+1914,Quillsh Wammy,1913
+1915,Arimi Suzuki,1914
+1916,Mirei Sakaki,1915
+1917,Isaak Fernand von Kämpfer,1916
+1918,Tenma Pegasus,1917
+1919,Feena Fam Earthlight,1918
+1920,Yami Yuugi,1919
+1921,Takiko Okuda,1920
+1922,Nobutsuna Naoe,1921
+1923,Jiro,1922
+1924,Ryuuichi Sakuma,1923
+1925,Kazumi Asakura,1924
+1926,Laharl,1925
+1927,Lionel Taylor,1926
+1928,Randy Maclean,1927
+1929,Cheza,1928
+1930,Megumi Takani,1929
+1931,Ilforte Grantz,1930
+1932,Genzo Soga,1931
+1933,Minami Iwasaki,1932
+1934,Silver Knight,1933
+1935,Yuuji Sakai,1934
+1936,Tabool,1935
+1937,Seiryuu,1936
+1938,Miho Fujikawa,1937
+1939,Shiho Huit,1938
+1940,Rena Ryuuguu,1939
+1941,Oscar François de Jarjayes,1940
+1942,Abel Nightroad,1941
+1943,Ergo Proxy,1942
+1944,Mikagi Shiso,1943
+1945,Renji Abarai,1944
+1946,Senes Giat,1945
+1947,Alexander Anderson,1946
+1948,Touma Norstein,1947
+1949,Yoritada Minamoto no,1948
+1950,Aerith Gainsborough,1949
+1951,Shizumasa Touguu,1950
+1952,Mariya Mikado,1951
+1953,Chiku-rin,1952
+1954,Paul Wang,1953
+1955,Rin Todoroki,1954
+1956,Conan Edogawa,1955
+1957,Risona Aizawa,1956
+1958,Valgaav,1957
+1959,Toushirou Hijikata,1958
+1960,Tsutomu Yamaguchi,1959
+1961,Soushi Minashiro,1960
+1962,Keita Kawahira,1961
+1963,Ryuushi Shiratori,1962
+1964,Shito Tachibana,1963
+1965,Haru Glory,1964
+1966,Michiru Kita,1965
+1967,Haruka Shitow,1966
+1968,Niina Isokawa,1967
+1969,Masahiro Abe no,1968
+1970,Bes Jordan,1969
+1971,Flora,1970
+1972,Jinto Linn,1971
+1973,Vicious,1972
+1974,Spencer Henry,1973
+1975,Hiroto Kanazawa,1974
+1976,Tsubasa Kawai,1975
+1977, Tanaka,1976
+1978,Kouketsu Ryousou,1977
+1979,Gai Kurasawa,1978
+1980,Mashiro Blan de Windbloom,1979
+1981,Ging Freecss,1980
+1982,Kintarou Tooyama,1981
+1983,William de Farnese,1982
+1984,Miaka Yuuki,1983
+1985,Soi Fon,1984
+1986,Haruka Armitage,1985
+1987,Momoha Odori,1986
+1988,Toboe,1987
+1989,Franz d'Epinay,1988
+1990,Kusanagi Shiyu,1989
+1991,Masahiko Kutani,1990
+1992,Shuji's Father,1991
+1993,Kippei Katakura,1992
+1994,Yakumo Tsukamoto,1993
+1995,Setsuna Sakurazaki,1994
+1996,Kullweet Envatilia,1995
+1997,Lamies,1996
+1998,Maes Hughes,1997
+1999,Jet Black,1998
+2000,Nami,1999
+2001,Esther Blanchett,2000
+2002,Jet Siegel,2001
+2003,Announcer,2002
+2004,Genyousai Yanagi,2003
+2005,Priscilla Asagiri,2004
+2006,Shinichi Chiaki,2005
+2007,Kourin,2006
+2008,Zagato,2007
+2009,Lilie Adean,2008
+2010,Daigorou,2009
+2011,Mansairaku,2010
+2012,Aozaru,2011
+2013,Misa Kakizaki,2012
+2014,Karen Kasumi,2013
+2015,Kazuma Azuma,2014
+2016,Maya Bryce,2015
+2017,Satomi Ozawa,2016
+2018,Hijiri Kirishima,2017
+2019,Yutaka Takenouchi,2018
+2020,Yamato Akitsuki,2019
+2021,Kyouhei Takano,2020
+2022,Kintarou Ooe,2021
+2023,Tsukune Aono,2022
+2024,Bean Bandit,2023
+2025,Earl Tyrant,2024
+2026,Eduard Markgraf von Sekt Braunschweig,2025
+2027,Arima Emerson,2026
+2028,Mira-kun,2027
+2029,Mihael Keehl,2028
+2030,Othello Farrell,2029
+2031,Yuri Killian,2030
+2032,Adonis,2031
+2033,Masahiko Kida,2032
+2034,Dilandau Albatou,2033
+2035,Barbabelle,2034
+2036,Aya Toujou,2035
+2037,Sefiria Fam Earthlight,2036
+2038,Tetsuya Niwa,2037
+2039,Euphemia li Britannia,2038
+2040,Kio Kaidou,2039
+2041,Mikan Natsu,2040
+2042,Bianca von Vandembagu,2041
+2043,Nenki Mino,2042
+2044,Tatsuha Uesugi,2043
+2045,Ruki Makino,2044
+2046,Minoru Kokubunji,2045
+2047,Caren,2046
+2048,Tomoe Yukishiro,2047
+2049,Shu Aiba,2048
+2050,D'Eon de Beaumont,2049
+2051,Soujirou Ayanokouji,2050
+2052,Pique,2051
+2053,Suguru Kashiwagi,2052
+2054,Ryou Saeba,2053
+2055,Itsuki Minami,2054
+2056,Mizuki Shinohara,2055
+2057,Kiyal Bachika,2056
+2058,Vivi Nefertari,2057
+2059,Fei Kuu,2058
+2060,Zel,2059
+2061,Tomomasa Tachibana no,2060
+2062, Sakano,2061
+2063,Lilie,2062
+2064,Cain Nightroad,2063
+2065,Signum,2064
+2066,Shizuno Misaki,2065
+2067,Tomokazu Seki,2066
+2068,Satoshi Houjou,2067
+2069,Aqua Regina,2068
+2070,Tooru Honda,2069
+2071,Atari Maeda,2070
+2072,Gioseffo Croce,2071
+2073,Phyllo,2072
+2074,Staff Officer Black,2073
+2075,Dutch,2074
+2076,Duelo McFile,2075
+2077,Kunihiko Moji,2076
+2078,Haruka Suzushiro,2077
+2079,Ginko Echigoya,2078
+2080,Ubik,2079
+2081,Yu Hayakawa,2080
+2082,Amuro Ray,2081
+2083,Hikari Kuroda,2082
+2084,Oscar Colorado,2083
+2085,Teach Marshall D.,2084
+2086,Miu Matsuoka,2085
+2087,Nerine,2086
+2088,Yuzuki Kaede,2087
+2089,Akira Sakamoto,2088
+2090,Ebisu no Zukin,2089
+2091,Lorelei,2090
+2092,Akihiro Okamura,2091
+2093,Misuzu Kamio,2092
+2094,Amuria,2093
+2095,Shuga,2094
+2096,Nodoka Miyazaki,2095
+2097,Chiyoko Fujiwara,2096
+2098,Grimmjow Jaegerjaquez,2097
+2099,Quatre Raberba Winner,2098
+2100,Orochimaru,2099
+2101,Maiko Yukino,2100
+2102,Kakyo Kuzuki,2101
+2103,Asuta Soro,2102
+2104,Ai Enma,2103
+2105,Rin Tsuchimi,2104
+2106,Keroberos,2105
+2107,Kazuki Hihara,2106
+2108,Momoko Kuzuryuu,2107
+2109,Hikaru Shindou,2108
+2110,Chiyo Tsukidate,2109
+2111,Reiyon,2110
+2112,Ezra Vieil,2111
+2113,Onsokumaru,2112
+2114,Shinon Kouzuki,2113
+2115,Babbo,2114
+2116,Masami Saotome,2115
+2117,Ryouko Kaminagi,2116
+2118,Miki Koishikawa,2117
+2119,Edward,2118
+2120,Kouji Imai,2119
+2121,Lohmeyer-senpai,2120
+2122,Yuzuru Narita,2121
+2123,Rue Kuroha,2122
+2124,Maggie Mui,2123
+2125,Miria,2124
+2126,Tooga Yagari,2125
+2127,Shiho Munakata,2126
+2128,Suguru Fujisaki,2127
+2129,Youichi Hiruma,2128
+2130,Fulle,2129
+2131,Arumi Asahina,2130
+2132,Kiyosumi Morimura,2131
+2133,Mahoro Andou,2132
+2134,Menchi,2133
+2135,Byakko,2134
+2136,Somuku Kanou,2135
+2137,Ryouhei Ogawara,2136
+2138,Ichika Tachibana,2137
+2139,Anubituf,2138
+2140,Kusuriuri,2139
+2141,Souma Akizuki,2140
+2142,Genichirou Sanada,2141
+2143,Prinesca Yugiri,2142
+2144,Jinzouningen 17-gou,2143
+2145,Daiichi Yamura,2144
+2146,Megumi Minami,2145
+2147,Ayumu Yamazaki,2146
+2148,Youjirou Akizuki,2147
+2149,Kirino Konosaka,2148
+2150,Jun Lee,2149
+2151,Hiroki Tsujiai,2150
+2152,Nana,2151
+2153,Ganju Shiba,2152
+2154,Ichiko Takashima,2153
+2155,Chigusa Sakai,2154
+2156,Mana Tatsumiya,2155
+2157,Lusca,2156
+2158,Shuuji Hanamoto,2157
+2159,Shiro Amada,2158
+2160,Kambei Shimada,2159
+2161,Paiway Underberg,2160
+2162,Chizuru Maihara,2161
+2163,Arimasa Tsuchimikado,2162
+2164,Sergeant Metallic,2163
+2165,Karen Clavius,2164
+2166,Touka Kureha,2165
+2167,Natsuko Kawashima,2166
+2168,Jealous,2167
+2169,Shouko Nogami,2168
+2170,Iichirou Sudou,2169
+2171,Dracula Man,2170
+2172,Bulma's Mother,2171
+2173,Dewey Novak,2172
+2174,Naoto Kouzuki,2173
+2175,Silvana Gleone,2174
+2176,Noriko Nishizaki,2175
+2177,Chie Hallard,2176
+2178,Hotaru Shiraishi,2177
+2179,Shiori Misaka,2178
+2180,Eureka,2179
+2181,Erio Mondial,2180
+2182,Tachibana Kamiya,2181
+2183,Kite,2182
+2184,Rui Hanazawa,2183
+2185,Mao Jahana,2184
+2186,Nobuko Ishihara,2185
+2187,Saber,2186
+2188,Misono,2187
+2189,Kamille Bidan,2188
+2190,Hazuki,2189
+2191,Pierre Vieira,2190
+2192,Clef,2191
+2193,Mashiro Kazahana,2192
+2194,Jun Aoi,2193
+2195,Noriko Takaya,2194
+2196,Chachamaru Karakuri,2195
+2197,Kaede Minakami,2196
+2198,Kaze Kuroki,2197
+2199,Sousuke Aizen,2198
+2200,Kate Ashley,2199
+2201,Kouta Otoyama,2200
+2202,Tooru Tsukioka,2201
+2203,Kururu Sumeragi,2202
+2204,Kousuke Tsuda,2203
+2205,Eriol Hiiragizawa,2204
+2206,Saga,2205
+2207,Bloodberry,2206
+2208,Tama Hieda,2207
+2209,Beauty,2208
+2210,Kayano,2209
+2211,Julia Silverstein,2210
+2212,Michel Ninorich,2211
+2213,Stefan,2212
+2214,Mitsune Konno,2213
+2215,Magane Takada,2214
+2216,Shamal,2215
+2217,Anna Respighi,2216
+2218,Benge,2217
+2219,John Woo,2218
+2220,Nagisa Aoi,2219
+2221,Jinzouningen 13-gou,2220
+2222,Gaku Manabe,2221
+2223,Rufus Shinra,2222
+2224,Mokuba Kaiba,2223
+2225,Cisqua,2224
+2226,Kozlov L Grebnev,2225
+2227,Osamu Yasuhara,2226
+2228,Teletha Testarossa,2227
+2229,Lucien Debray,2228
+2230,Boy,2229
+2231,Ellis,2230
+2232,Umibouzu,2231
+2233,Joutarou Kaga,2232
+2234,Becky Farrah,2233
+2235,Tsuru-Sennin,2234
+2236,Yukifumi Toudou,2235
+2237,Yuuta Takemoto,2236
+2238,Hyouko,2237
+2239,Corkus,2238
+2240,May Wong,2239
+2241,Akari Kanzaki,2240
+2242,Tomoka Lana Jude,2241
+2243,Shuuzou Matsutani,2242
+2244,Kanae,2243
+2245,Donald Curtis,2244
+2246,Naoto Ooizumi,2245
+2247,Haruka,2246
+2248,Shinichi Mechazawa,2247
+2249,Kurz Weber,2248
+2250,Heihachi Hayashida,2249
+2251,Masako Hara,2250
+2252,Anzu Mazaki,2251
+2253,Kei Kishimoto,2252
+2254,Sumomo Akihime,2253
+2255,Kohryu,2254
+2256,Eirote Borchard,2255
+2257,Koboshi Uematsu,2256
+2258,Belle,2257
+2259,Sakomizu Cardinal,2258
+2260,Sousuke Sagara,2259
+2261,Kamui Shirou,2260
+2262,Madoka Kugimiya,2261
+2263,Touko Amino,2262
+2264,Ruri Hoshino,2263
+2265,Koemushi,2264
+2266,Momoko Orizuka,2265
+2267,Shen-Long Belvedere,2266
+2268,Longueville,2267
+2269,Daichi Sawaguchi,2268
+2270,Jung Freud,2269
+2271,Elvy Hadhiyat,2270
+2272,Jin Tsurasawa,2271
+2273,Kazuki Tsuda,2272
+2274, Arakawa,2273
+2275,Albedo Piazzolla,2274
+2276,Lastelle,2275
+2277,Sophia Belin,2276
+2278,Mikki,2277
+2279,Kaoru Koganei,2278
+2280,Shuuichi Aizawa,2279
+2281,Satsuki Kusakabe,2280
+2282,Saemon Kisaragi,2281
+2283,Enki,2282
+2284,Johann Faust VIII,2283
+2285,Freedert,2284
+2286,Hisui,2285
+2287,Excel,2286
+2288,Karman,2287
+2289,Miya Clochette,2288
+2290,Mutsumi Otohime,2289
+2291,Seiko Rikiishi,2290
+2292,Chizuru Honda,2291
+2293,Kanta Oogaki,2292
+2294,Toushirou Hitsugaya,2293
+2295,Shimako Toudou,2294
+2296,Lord Darcia the Third,2295
+2297,Hisashi Mitsui,2296
+2298,Fukiko Ichinomiya,2297
+2299,Satsuki Yatoji,2298
+2300,Yachiru Kusajishi,2299
+2301,Jun Manjoume,2300
+2302,Yousuke Fukazawa,2301
+2303,Justy Ueki Tylor,2302
+2304,Hamrio Musica,2303
+2305,Yuuichi Tate,2304
+2306,Momoka Kawakabe,2305
+2307,Yuzuyu Sakashita,2306
+2308,Mimi,2307
+2309,Komaki Kamiya,2308
+2310,Elmeida,2309
+2311,Natsuki Kuga,2310
+2312,Ulquiorra Cifer,2311
+2313,Cathy Taymor,2312
+2314,Shinji Ikari,2313
+2315,Mizue Hamasaka,2314
+2316,Commander Red,2315
+2317,Van Flyheight,2316
+2318,Mint Aizawa,2317
+2319,Misaki Kirihara,2318
+2320,Bekkou,2319
+2321,General Blue,2320
+2322,Kyouji Kagami,2321
+2323,Haruka Amami,2322
+2324,Shido Fuyuki,2323
+2325,Sumire Takahana,2324
+2326,Bacterian,2325
+2327,Soushi Asamoto,2326
+2328,Kazuomi Honjou,2327
+2329,Sanji,2328
+2330,Nina Einstein,2329
+2331,Yuuko Ichihara,2330
+2332,Gadved Gaod,2331
+2333,Karin Sasamori,2332
+2334,Riku Aoba,2333
+2335,Novem,2334
+2336,Ginei Morioka,2335
+2337,Cecilie von Spitzberg,2336
+2338,Witch of the Waste,2337
+2339,Jodie Hayward,2338
+2340,Ukon Yatsurugi,2339
+2341,Shiki Ryougi,2340
+2342,Ranma Saotome,2341
+2343,Natsu Tanimoto,2342
+2344,Akari,2343
+2345,Miyako,2344
+2346,Jan Puu,2345
+2347, Taniguchi,2346
+2348,Yuujirou Shihoudani,2347
+2349,Enel,2348
+2350,Yukito Tsukishiro,2349
+2351,Negi Springfield,2350
+2352,Tetsuro Segawa,2351
+2353,Takeru Takaishi,2352
+2354,Megumi Sagano,2353
+2355,Setsuna Kiyoura,2354
+2356,Lina Inverse,2355
+2357,Taii,2356
+2358,Yohko Helene,2357
+2359,Hikaru Hitachiin,2358
+2360,Yousuke Koiwai,2359
+2361,Clovis la Britannia,2360
+2362,Don Patch,2361
+2363,Elda Maaka,2362
+2364,Tsubasa Shibahime,2363
+2365,Tenkaichi Budokai Announcer,2364
+2366,Takenori Akagi,2365
+2367,Nanako Aoi,2366
+2368,Flonne,2367
+2369,Sakura Matou,2368
+2370,Shin-Lu Belvedere,2369
+2371,Lunamaria Hawke,2370
+2372,Quent Yaiden,2371
+2373,Masaru Kodaka,2372
+2374,Haruhi Fujioka,2373
+2375,Killy,2374
+2376,Harry MacDowel,2375
+2377,Abiru Kobushi,2376
+2378,Marian Louvre,2377
+2379,Vanilla H,2378
+2380,Ichiru Kiryuu,2379
+2381,Chidori Kuruma,2380
+2382,Laertes Montague,2381
+2383,Kyouko Touno,2382
+2384,Keiichi Morisato,2383
+2385,Kagetsu,2384
+2386,Albert de Morcerf,2385
+2387,Guiche de Gramont,2386
+2388,Kyoushirou Toudou,2387
+2389,Kamon Nandaba,2388
+2390,Makie Sasaki,2389
+2391,Mercutio du Marchege,2390
+2392,Pandaikon,2391
+2393,Natsume Kisaragi,2392
+2394,Yukino Kikukawa,2393
+2395,Jullian Danglars,2394
+2396,Yayoi Alter,2395
+2397,Hiroyuki Tokumori,2396
+2398,Eyes Rutherford,2397
+2399,Hinagiku Katsura,2398
+2400,Megumi Reinard,2399
+2401,Sakujun Sa,2400
+2402,Reinhard von Lohengramm,2401
+2403,Isley,2402
+2404,Henry Maaka,2403
+2405,Nami Amou,2404
+2406,Seizou Kasumi,2405
+2407,Yukino Miyazawa,2406
+2408,Tarlotte,2407
+2409,Tobi,2408
+2410,Ranmaru Mori,2409
+2411,Fabula,2410
+2412,Enomoto,2411
+2413,Noriko Nijou,2412
+2414,Hamdo,2413
+2415,Miu Serizawa,2414
+2416,Yukihiko Naruse,2415
+2417,Kurou,2416
+2418,Rickert,2417
+2419,Shion Juujou,2418
+2420,Anna Rochefort,2419
+2421,Kanako Urashima,2420
+2422,Chizuko Ooe,2421
+2423,Tamaki Kousaka,2422
+2424,Kon Shinonome,2423
+2425,Francisco,2424
+2426,Kouichirou Oota,2425
+2427,Natsuki Takamizawa,2426
+2428,Reiji Namikawa,2427
+2429,Seina Katsura,2428
+2430,Aoi Misato,2429
+2431,Rein Tsunomoto,2430
+2432,Kushana,2431
+2433,Madlax,2432
+2434,Mizuki Mochizuki,2433
+2435,Wataru Tachibana,2434
+2436,Shinichirou Minato,2435
+2437,Issa Mihotoke,2436
+2438,Hayate Ayasaki,2437
+2439,Shuurei Kou,2438
+2440,Karim,2439
+2441,Yafuri Chao,2440
+2442,Dark Bakura,2441
+2443,Soutetsu Ibaragi,2442
+2444,Tenka Koganei,2443
+2445,Inori,2444
+2446,Shinji Kazama,2445
+2447,Henrietta,2446
+2448,Atsuko Chiba,2447
+2449,Yuto Kigai,2448
+2450,Makoto Sawatari,2449
+2451,Aoi Kusunoki,2450
+2452,Yuusuke Urameshi,2451
+2453,Pip Bernadotte,2452
+2454,Kaito Kiriya,2453
+2455,Borma,2454
+2456,Ikuto Noguchi,2455
+2457,Rinka Suzuki,2456
+2458,Dyne,2457
+2459,Seiko Kotobuki,2458
+2460,Izumi Segawa,2459
+2461,John Elwood Shepherd,2460
+2462,Misa Hayase,2461
+2463,Iroha Miyamoto,2462
+2464,Rebecca Miyamoto,2463
+2465,Kei Kusanagi,2464
+2466,Lady Jaguara,2465
+2467,Pino,2466
+2468,Uranai Baba,2467
+2469,Sagiri,2468
+2470, Tsuruya,2469
+2471,Ichigo Morino,2470
+2472,Mahiro Muto,2471
+2473,Eon Green,2472
+2474,Burn Griffith,2473
+2475,Zero,2474
+2476,Tanya Natdhipytadd,2475
+2477,Sesshoumaru,2476
+2478,Teana Lanster,2477
+2479,Nanashi,2478
+2480,Nagare Akatsuki,2479
+2481,Ako Izumi,2480
+2482,Maurice,2481
+2483,Yukariko Sanada,2482
+2484,Ryuu Amakusa,2483
+2485,Risa Harada,2484
+2486,Zabuza Momochi,2485
+2487,Dumas Schuramux,2486
+2488,Wolfram von Bielefeld,2487
+2489,Asami Kurosaki,2488
+2490,Kaige,2489
+2491,Mai Kawasumi,2490
+2492,Friagne,2491
+2493,Natsume Hyuuga,2492
+2494,Tetsunosuke Ichimura,2493
+2495,Ennis,2494
+2496,Kiri Koshiba,2495
+2497,Mitsuki Hayase,2496
+2498,Guu,2497
+2499,Kazuko Suema,2498
+2500,Ren Seto,2499
+2501,Seiji Ogata,2500
+2502,Juudai Yuuki,2501
+2503,Ethan Pelerin,2502
+2504,Min,2503
+2505,Kogorou Mouri,2504
+2506,Vash the Stampede,2505
+2507,Mikoto Minagi,2506
+2508,Third,2507
+2509,Cynthia,2508
+2510,Shirou Mibu,2509
+2511,Kyousuke Kawachi,2510
+2512,Kyouko Tokiwa,2511
+2513,Jura Basil Elden,2512
+2514,Roy Coleman,2513
+2515,Madoka Narumi,2514
+2516,Mamimi Samejima,2515
+2517,Zelman Clock,2516
+2518,Chevreuse,2517
+2519,Takayuki Utsunomiya,2518
+2520,Kazuki Endou,2519
+2521,Hayato Fuurinji,2520
+2522,Ban Midou,2521
+2523,Seikichi Tamaya,2522
+2524,Mamoru Chiba,2523
+2525,Takeo Takakura,2524
+2526,Takeshi Yamato,2525
+2527,Blanc Neige,2526
+2528,Takeshi,2527
+2529,Yuuko Harada,2528
+2530,Kiyomaro Takamine,2529
+2531,Souichirou Nagi,2530
+2532,Galil,2531
+2533,Kaoru Orihara,2532
+2534,Kyotarou Ooshima,2533
+2535,Kensuke Nimura,2534
+2536,Megumi Hidaka,2535
+2537,Reika Mishima,2536
+2538,Kai Kudou,2537
+2539,Ryohei Tachibana,2538
+2540,Re-l Mayer,2539
+2541,Akane,2540
+2542,Seiichiro,2541
+2543,Marlene Angel,2542
+2544,Rika Sena,2543
+2545,Hiroki,2544
+2546,Kyouji Kasshu,2545
+2547,Mikoto Yutaka,2546
+2548,Yukihito,2547
+2549,Sumi Kuroi,2548
+2550,Takamori Saigou,2549
+2551,Masaki Makabe,2550
+2552,Lyones Theo Earthlight,2551
+2553,Tsukasa,2552
+2554,Takai Kiryu,2553
+2555,Yukino Chrysant,2554
+2556,Masaomi Oogami,2555
+2557,Seikai,2556
+2558,Aya Sawada,2557
+2559,Keiichi Tamaru,2558
+2560,Luck Gandor,2559
+2561,Onimaru,2560
+2562,Kyou Yamada,2561
+2563,Bumblebee,2562
+2564,Tsukishiro,2563
+2565,Shione Unno,2564
+2566,Mitsuki Kouyama,2565
+2567,Doc,2566
+2568,Mimiru,2567
+2569,Vita,2568
+2570,Belldandy,2569
+2571,Kouseki Ryoutou,2570
+2572,Takashi Morinozuka,2571
+2573,Satan,2572
+2574,Reishin Kou,2573
+2575,Adiane,2574
+2576,Ginta Suou,2575
+2577,Kidaf Gillot,2576
+2578,Graujio,2577
+2579,Hake,2578
+2580,Rika Harada,2579
+2581,Nunnally Lamperouge,2580
+2582,Katsuya Mori,2581
+2583,Kazuya Krau-xeku,2582
+2584,Kenzou Tenma,2583
+2585,Nana Oosaki,2584
+2586,Kira Yamato,2585
+2587,Sadaharu Inui,2586
+2588,Hana Tokimiya,2587
+2589,Amane Ootori,2588
+2590,Reki,2589
+2591,Tae Shimura,2590
+2592,Domon Kasshu,2591
+2593,Rentarou Futaba,2592
+2594,Momiji Souma,2593
+2595,Kanako Hosokawa,2594
+2596,Kagura Souma,2595
+2597,Kurau Amami,2596
+2598,Isuzu Souma,2597
+2599,Juri Arisugawa,2598
+2600,Alice Uzuki,2599
+2601,Tsuchinaga,2600
+2602,Shizuka Asada,2601
+2603,Nami Sato,2602
+2604,Ekou Houshunin,2603
+2605,Mukuro Rokudou,2604
+2606,Takashi Ayanokouji,2605
+2607,Cross Marian,2606
+2608,Mawari Zenigata,2607
+2609,Richard Lancelot,2608
+2610,Yuuki Cross,2609
+2611,Yuhma Casull,2610
+2612,Kaon,2611
+2613,Kyousuke Imadori,2612
+2614,Kanna,2613
+2615,Marron,2614
+2616,Layla Ashley,2615
+2617,Kaori Sakuragi,2616
+2618,Kyouichi Saionji,2617
+2619,Yasuaki Abe no,2618
+2620,Lloyd Irving,2619
+2621,Durer,2620
+2622,Rikiei Nagatomi,2621
+2623,Sakura Haruno,2622
+2624,Ryokan Kurita,2623
+2625,Ryouko Asakura,2624
+2626,Rey Za Burrel,2625
+2627,Jo,2626
+2628,Yuu Matsuura,2627
+2629,Lettuce Midorikawa,2628
+2630,Silva Zoldyck,2629
+2631,Yukitaka no Fujiwara,2630
+2632,Yoshimi Satou,2631
+2633,Kenta Usui,2632
+2634,Natsumi Tsujimoto,2633
+2635,Urd,2634
+2636,Mayumi Thyme,2635
+2637,Setsuna Meiou,2636
+2638,Kotarou Higuchi,2637
+2639,Shimei Ryomou,2638
+2640,Rei Hasekura,2639
+2641,Amber,2640
+2642,Ten no Koe (Narrator),2641
+2643,Dev,2642
+2644,Kazuki Fuuchouin,2643
+2645,MakubeX,2644
+2646,Yuuri Shibuya,2645
+2647,Teoro,2646
+2648,Presea,2647
+2649,Cronos de Medici,2648
+2650,Natsue Awayuki,2649
+2651,Henri Claytor,2650
+2652,Eigetsu To,2651
+2653,Kurumi,2652
+2654,Meige,2653
+2655,Daisuke Motomiya,2654
+2656,Rider,2655
+2657,Renka Ma,2656
+2658,Ashitaka,2657
+2659,Rena Lanford,2658
+2660,Iruka Umino,2659
+2661,Riza Hawkeye,2660
+2662,Nuwangi,2661
+2663,Raki,2662
+2664,Mika Ayanokouji,2663
+2665,Rid Hershel,2664
+2666,Mune-mune,2665
+2667,Sloth,2666
+2668,Kyuu Oda,2667
+2669,Takeshi Hokuto,2668
+2670,Leon D.S. Geeste,2669
+2671,Ginias Sahalin,2670
+2672,Jeremy Charles Ferhlan,2671
+2673,Soi,2672
+2674,Tyki Mikk,2673
+2675,Hakkai Cho,2674
+2676,Eiri Yuki,2675
+2677,Masuo Fuguno,2676
+2678,Nene Romanova,2677
+2679,Kano Kirishima,2678
+2680,Vincent Volaju,2679
+2681,Forbesii,2680
+2682,Yashamaru,2681
+2683,Sven Cal Bayang,2682
+2684,Kokone Takatsu,2683
+2685,Ren Tao,2684
+2686,Mako,2685
+2687,Nova,2686
+2688,Makoto Kikuchi,2687
+2689,Rin Natsuki,2688
+2690,Mamori Anezaki,2689
+2691,Ai Kaminari,2690
+2692,Yuuji Kousaka,2691
+2693,Schrödinger,2692
+2694,Arcueid Brunestud,2693
+2695,Sylia Stingray,2694
+2696,Fumie Hashimoto,2695
+2697,Rock Lee,2696
+2698,Irene,2697
+2699,Loz,2698
+2700,Chloe,2699
+2701,Gourry Gabriev,2700
+2702,Izumi Sakibara,2701
+2703,Hige,2702
+2704,Melissa,2703
+2705,Magi,2704
+2706,Mari Nishino,2705
+2707,Atsushi,2706
+2708,Chapa-O,2707
+2709,Deneve,2708
+2710,Raul Creed,2709
+2711,Miki Miyama,2710
+2712,Kisara Nanjou,2711
+2713,Ginta Toramizu,2712
+2714,Kaname Ougi,2713
+2715,Maria Alucard,2714
+2716,Youji Kudou,2715
+2717,Noboru Yamaguchi,2716
+2718,Layla Hamilton,2717
+2719,Kouichi Zenigata,2718
+2720,Kuranosuke Shiraishi,2719
+2721,Namu,2720
+2722,Yamato,2721
+2723,Rinka Hokazono,2722
+2724,Laetitia,2723
+2725,Tak Carter,2724
+2726,Pacifica Casull,2725
+2727,Van Argiano,2726
+2728,Phillip Rosenberg,2727
+2729,Shikamaru Nara,2728
+2730,Arayoshi Hatori,2729
+2731,Jaken,2730
+2732,Yurika Misumaru,2731
+2733,Hyakushiki Kaito,2732
+2734,Kasha Imhof,2733
+2735,Kazuki Muto,2734
+2736,Michael Garret,2735
+2737,Trunks,2736
+2738,Karin Hanazono,2737
+2739,Daisuke Aurora,2738
+2740,Ran Fujimiya,2739
+2741,Kagura,2740
+2742,Shion Sonozaki,2741
+2743,Yukina,2742
+2744,Saki Kijima,2743
+2745,Lua Klein,2744
+2746,Etna,2745
+2747,Sang,2746
+2748,Tomoko Hoshina,2747
+2749,Kaito Doumoto,2748
+2750,Seijiro Inui,2749
+2751,Rimuto,2750
+2752,KOS-MOS,2751
+2753,Kai Hiwatari,2752
+2754,Touka Miyashita,2753
+2755,Rino Rando,2754
+2756,Agito Wanijima,2755
+2757,Hibiki Kennou,2756
+2758,Amane Oohara,2757
+2759,Eve Genoard,2758
+2760,Takeshi Jinno,2759
+2761,Inori Oeyama,2760
+2762,Eri Kisaki,2761
+2763,Suigetsu Hoozuki,2762
+2764,Aono Morimiya,2763
+2765,Sekima Hiwatari,2764
+2766,Shouko Futami,2765
+2767,Tsuyuri,2766
+2768,Sakuya Ookouchi,2767
+2769,Midori Chitose,2768
+2770,Rosalie Claudel,2769
+2771,Kikuchiyo,2770
+2772,Gilgamesh,2771
+2773,Eva Wei,2772
+2774,Kyousuke Date,2773
+2775,Rey Suzaku,2774
+2776,Shirley Fenette,2775
+2777,Kai Mikawa,2776
+2778,Uryuu Ishida,2777
+2779,Talia Gladys,2778
+2780,Satoshi,2779
+2781,Kotori Monou,2780
+2782,Kazuma Mikura,2781
+2783,Fuyumi Ootori,2782
+2784,Dvergr,2783
+2785,Riki,2784
+2786,Nanase Senjou,2785
+2787,Multi HMX-12,2786
+2788,Fuyumi,2787
+2789,Kaito Wanijima,2788
+2790,Karin Takakura,2789
+2791,Nanoha Takamachi,2790
+2792,Aiko Mary Harmony,2791
+2793,Isao Kako,2792
+2794,Seimei Abe no,2793
+2795,Koshirou Chikuma,2794
+2796,Sanjuro,2795
+2797,Athena Glory,2796
+2798,Kurogane,2797
+2799,Mai Asagiri,2798
+2800,Mizuki Segawa,2799
+2801,Nanaho Kinjo,2800
+2802,Gaku Namikiri,2801
+2803,Renji Magatsu,2802
+2804,Akiko Minase,2803
+2805,Dianna Soreil,2804
+2806,Kappei Sakamoto,2805
+2807,Marco Tongi,2806
+2808,Riku Tachibana,2807
+2809,Souji Okita,2808
+2810,You Komiyama,2809
+2811,Junko Aizawa,2810
+2812,Petit Charat,2811
+2813,Fumihiko Matsumaru,2812
+2814,Villetta Nu,2813
+2815,May-Yen,2814
+2816,Ken Nakajima,2815
+2817,Chloe Klick,2816
+2818,Menou Kurashina,2817
+2819,Wufei Chang,2818
+2820,Bull Armor,2819
+2821,Yoshitaka Waya,2820
+2822,Tybalt,2821
+2823,Yukiko Steavens,2822
+2824,Heigorou Suzuki,2823
+2825,Big Mom,2824
+2826,Tetsu Sugisaki,2825
+2827,Masataka Takayanagi,2826
+2828,Durand,2827
+2829,Itsuki Koizumi,2828
+2830,Shawlong Qu Fong,2829
+2831,William Shin,2830
+2832,Gareas Elidd,2831
+2833,Bookman,2832
+2834,Kyon's Sister,2833
+2835,Erika Kiriya,2834
+2836,Asuka Tenjouin,2835
+2837,Kinon Bachika,2836
+2838,Hevn,2837
+2839,Thor Klein,2838
+2840,Runa Tokisaka,2839
+2841,Volkan,2840
+2842,Heitarou Kawara,2841
+2843,Milly Thompson,2842
+2844,Giovanni Bertuccio,2843
+2845,Yukika Karakuri,2844
+2846,Ebi,2845
+2847,Lili,2846
+2848,Midori,2847
+2849,Akito Hayama,2848
+2850,Hiroko Haruna,2849
+2851,Manzou Sakami,2850
+2852,Hayato Marikoji,2851
+2853,Toshi,2852
+2854,Light Yagami,2853
+2855,Kazuki Shikimori,2854
+2856,Lyserg Diethel,2855
+2857,Ringo Noyamano,2856
+2858,Cosmo Yuuki,2857
+2859,Shiro,2858
+2860,Emeraude,2859
+2861,Tima,2860
+2862,Hiro,2861
+2863,Karl Lichter von Randoll,2862
+2864,Madoka Ayukawa,2863
+2865,Alvis E. Hamilton,2864
+2866,Vanessa Rene,2865
+2867,Sena Kobayakawa,2866
+2868,Tenma Tsukamoto,2867
+2869,Satomi Hakase,2868
+2870,Pete Armstrong,2869
+2871,Retsu Unohana,2870
+2872,Kouji Minamoto,2871
+2873,Kei Hiwatari,2872
+2874,Shin Mizunoe,2873
+2875,Yuri Yamamoto,2874
+2876,Sayuri Hida,2875
+2877,Robin,2876
+2878,Ryousuke Takahashi,2877
+2879,Carrossea Doon,2878
+2880,Ami Mizuno,2879
+2881,Budoukiba,2880
+2882,Victoria Danglars,2881
+2883,May Hopkins,2882
+2884,Himuro Saeki,2883
+2885,Nabeshin,2884
+2886,Alucard,2885
+2887,Fumi Himeno,2886
+2888,Yayoi Fujisawa,2887
+2889,Barbazoo,2888
+2890,Chibodee Crocket,2889
+2891,Kyou Souma,2890
+2892,Harunobu Madarame,2891
+2893,Koukin Shuuyu,2892
+2894,Mayuri Kurotsuchi,2893
+2895,Cherry,2894
+2896,Kazune Kujou,2895
+2897,Kentarou Nara,2896
+2898,Liru,2897
+2899,Ryou Shirogane,2898
+2900,Miina Miyafuji,2899
+2901,Lan Fan,2900
+2902,Ink Nijihara,2901
+2903,Tony,2902
+2904,Matsunosuke Shibui,2903
+2905,Diva,2904
+2906,Yoshimori Sumimura,2905
+2907,Retro,2906
+2908,Ray Lundgren,2907
+2909,Suzu Edogawa,2908
+2910,Kunugi-tan,2909
+2911,Sadaharu,2910
+2912,Yoshino Shimazu,2911
+2913,Zakuro Fujiwara,2912
+2914,Bernard Wiseman,2913
+2915,Dita Liebely,2914
+2916,Takumi Tokiha,2915
+2917,Koya Inukai,2916
+2918,Badou Nails,2917
+2919,Miyu Glear,2918
+2920,Minawa Andou,2919
+2921,Kahoru Osaragi,2920
+2922,Ryo Mashiba,2921
+2923,Asuka Atsukawa,2922
+2924,Myuuto,2923
+2925,Kei,2924
+2926,Ryouma Echizen,2925
+2927,Kaname Kenjou,2926
+2928,Gon Freecss,2927
+2929,Naoya Kirihara,2928
+2930,Akira Sukawara,2929
+2931,Norris Packard,2930
+2932,Junko Asagiri,2931
+2933,Luke Valentine,2932
+2934,Shugo Kunisaki,2933
+2935,Jin Takamizawa,2934
+2936,Matsuri Shihou,2935
+2937,Kuon Ginga,2936
+2938,Faye Valentine,2937
+2939,Toshizou Hijikata,2938
+2940,Onigiri,2939
+2941,Makoto Konno,2940
+2942,Mamoru Takamura,2941
+2943,Syo Nakamoto,2942
+2944,Midori Kasugano,2943
+2945,Hidetada Tokugawa,2944
+2946,You Asakura,2945
+2947,Bansai Kawakami,2946
+2948,Hororo,2947
+2949,Katan,2948
+2950,Miki Hanabishi,2949
+2951,Gen Fudou,2950
+2952,Meg,2951
+2953,Isabella Yamamoto,2952
+2954,Rika,2953
+2955,Youji Katou,2954
+2956,Kenji Kobayakawa,2955
+2957,Momo Hinamori,2956
+2958,Mepple,2957
+2959,Lepka,2958
+2960,Karada Iokawa,2959
+2961,Yoko Littner,2960
+2962,Takako Shimizu,2961
+2963,Neneko,2962
+2964,Tiz,2963
+2965,Kaien Cross,2964
+2966,Haku,2965
+2967,Kenshirou,2966
+2968,Charlotte Hélène d'Orléans,2967
+2969,Iktidal,2968
+2970,Seira Mimori,2969
+2971,Souichirou Yagami,2970
+2972,Hikari Horaki,2971
+2973,Paresu,2972
+2974,Kaoruko Someya,2973
+2975,Jianliang Li,2974
+2976,Douglas Rosenberg,2975
+2977,Caro Ru Lushe,2976
+2978,Tetsuo Kaga,2977
+2979,Yuuko Okonogi,2978
+2980,Ayu Tateishi,2979
+2981,Kana Iriya,2980
+2982,Mikoto Suou,2981
+2983,Vincent Valentine,2982
+2984,James Ironside,2983
+2985,Bonta-kun,2984
+2986,Iori,2985
+2987,Shani Andras,2986
+2988,Akiyuki Kishiro,2987
+2989,Wilhelmina Carmel,2988
+2990,Ryuk,2989
+2991,Shiine,2990
+2992,Tsukino Miyazawa,2991
+2993,Tomokazu Mikuri,2992
+2994,Randal Oland,2993
+2995,Tenten Koganei,2994
+2996,Roan,2995
+2997,Mutaito,2996
+2998,Kosuke Niwa,2997
+2999,Cibo,2998
+3000,Akira Kayama,2999
+3001,Kyousuke Munakata,3000
+3002,Mr. Kim,3001
+3003,Shizuka Nekonome,3002
+3004,Ren Maaka,3003
+3005,Juubee Nakaiya,3004
+3006,Lana,3005
+3007,Jirou Mochizuki,3006
+3008,Ryuunosuke Fujinami,3007
+3009,Jyubei Jimushi,3008
+3010,Heero Yuy,3009
+3011,Ovan,3010
+3012,Scar,3011
+3013,Tenchi Koganei,3012
+3014,Ren Kannagi,3013
+3015,Dee Laytner,3014
+3016,Snow,3015
+3017,Luciela,3016
+3018,Maki Tokitou,3017
+3019,Adam Lang,3018
+3020,Yukari Kamishiro,3019
+3021,Kenji Endou,3020
+3022,Jou Kido,3021
+3023,Sonoko Suzuki,3022
+3024,Remon Natsume,3023
+3025,Lauro,3024
+3026,Himeko Kurusugawa,3025
+3027,Ichigo Kurosaki,3026
+3028,Sono Hanasaki,3027
+3029,Danjo Kouga,3028
+3030,Lime,3029
+3031,Poom Poom,3030
+3032,Shirin,3031
+3033,Haruo Niijima,3032
+3034,Kozue Satou,3033
+3035,Chizuna Takashiro,3034
+3036,Tenma Morimura,3035
+3037,Mephisto,3036
+3038,Misora Kasuga,3037
+3039,Tsukino Azusagawa,3038
+3040,Nagasumi Michishio,3039
+3041,Nagi Naoe,3040
+3042,Akira E. Ferrari,3041
+3043,Lumière,3042
+3044,Ginga,3043
+3045,Maiza Avaro,3044
+3046,Nanaka Nakatomi,3045
+3047,Orihime Inoue,3046
+3048,Pinako Rockbell,3047
+3049,Mikimaro Shimura,3048
+3050,Dan Lang,3049
+3051,Tsubame Minami,3050
+3052,Dante,3051
+3053,Tamama,3052
+3054,Kensei Muguruma,3053
+3055,Beth,3054
+3056,Kirche Augusta Frederica von Anhalt-Zerbst,3055
+3057,Cid,3056
+3058,Sango,3057
+3059,Kanone Hilbert,3058
+3060,Natsumi Murakami,3059
+3061,Midori Saejima,3060
+3062,Ran Fuan,3061
+3063,Kaworu Nagisa,3062
+3064,Winry Rockbell,3063
+3065,Mio Hio,3064
+3066,Rosette Christopher,3065
+3067,Kai Nanami,3066
+3068,Kadowaki,3067
+3069,Motoko Minagawa,3068
+3070,Mahiru Minazuki,3069
+3071,Nicol Amarfi,3070
+3072,Shiraume Noyamano,3071
+3073,Mamoru Torigai,3072
+3074,Ryouji Fujioka,3073
+3075,Seijuurou Shin,3074
+3076,Chibiusa,3075
+3077,Motoko Kusanagi,3076
+3078,Takanari Touguu,3077
+3079,Cher Degré,3078
+3080,Tsukasa Kasuga,3079
+3081,Ikumi Oze,3080
+3082,Otoha Kisaragi,3081
+3083,Rina Takamiya,3082
+3084,Kaoru Tachibana,3083
+3085,Murrue Ramius,3084
+3086,Kazuma Yagami,3085
+3087,Junior,3086
+3088,Hajime Saitou,3087
+3089,Genkai,3088
+3090,Caterina Sforza,3089
+3091,Konoka Konoe,3090
+3092,Yuiko Hawatari,3091
+3093,Hotaru Imai,3092
+3094,Yuuki Morimura,3093
+3095,Suzuka,3094
+3096,Chihiro Ogino,3095
+3097,Drosselmeyer,3096
+3098,Iruga,3097
+3099,Neko-sensei,3098
+3100,Reiko Yuki,3099
+3101,Hiroshi Mitarai,3100
+3102,Koyomi Hare Nanaka,3101
+3103,Ryouta Miyagi,3102
+3104,Ushimitsu Minazuki,3103
+3105,Sunao Fujimori,3104
+3106,Hervé Girardot,3105
+3107,Hayato Ike,3106
+3108,Rick Thunderbolt,3107
+3109,Juushirou Ukitake,3108
+3110,Zenzou Hattori,3109
+3111,Leo Tsushima,3110
+3112,Ryou Asuka,3111
+3113,Isato,3112
+3114,Tomoko Arikura,3113
+3115,Nenene Sumiregawa,3114
+3116,Tick Jefferson,3115
+3117,Harry McKenzie,3116
+3118,Satoshi Imamiya,3117
+3119,Haro,3118
+3120,Shuuji,3119
+3121,Risa Koizumi,3120
+3122,Jean,3121
+3123,Iori Hida,3122
+3124,Nnoitra Gilga,3123
+3125,Kakeru Ozawa,3124
+3126,Hajiki Sanada,3125
+3127,Parfet Balblair,3126
+3128,Chika Yurikasa,3127
+3129,Dr. Gero,3128
+3130,Rio Mamiya,3129
+3131,Kouta,3130
+3132,Youko Mizuno,3131
+3133,Ayanojou Aburatsubo,3132
+3134,Kurohime,3133
+3135,Akeginu,3134
+3136,Kenichi Shirahama,3135
+3137,Anju Maaka,3136
+3138,Rina Touin,3137
+3139,Nina Tucker,3138
+3140,Shinji Hirako,3139
+3141,Hajime,3140
+3142,Tomo Takino,3141
+3143,Mika Miyama,3142
+3144,Nagata,3143
+3145,Manatsu Kuroki,3144
+3146,Nabiki Tendou,3145
+3147,Komaki Sakurai,3146
+3148,Keitarou Urashima,3147
+3149,Nakuru Akizuki,3148
+3150,Solomon Goldsmith,3149
+3151,Dias Flac,3150
+3152,Shinobu,3151
+3153,Kyuzo,3152
+3154,Ayako Matsuzaki,3153
+3155,Kurama,3154
+3156,Shimon Takagi,3155
+3157,Alister Agrew,3156
+3158,Keita Itou,3157
+3159,Suefumi Ono,3158
+3160,Osuzu,3159
+3161,Seiji,3160
+3162,Kadaj,3161
+3163,Sasuke Sarutobi,3162
+3164,Masaya Aoyama,3163
+3165,Freddie,3164
+3166,Mizuki Agatsuma,3165
+3167,Rosalie Lamorlière,3166
+3168,Reiji Oozora,3167
+3169,Ren Ichimoku,3168
+3170,Junpei Manaka,3169
+3171,Sanzoku Kuma,3170
+3172,Yusuke Mizuki,3171
+3173,Galdino,3172
+3174,Zoro Roronoa,3173
+3175,William Will Woo,3174
+3176,Shogo Asagi,3175
+3177,Kazumi Aihara,3176
+3178,Shinnosuke Nohara,3177
+3179,Miss Lucy,3178
+3180,Ryuuto Asamiya,3179
+3181,Slan,3180
+3182,Miriallia Haw,3181
+3183,Aoi Matsubara,3182
+3184,Shou Marufuji,3183
+3185,Noélle Bor,3184
+3186,Ukon,3185
+3187,Pachira,3186
+3188,Chisa Fujimiya,3187
+3189,Weda,3188
+3190,Orphen,3189
+3191,Sonny Wong,3190
+3192,Taiko Koizumi,3191
+3193,Kogenta,3192
+3194,Dorii,3193
+3195,Genius Sage,3194
+3196,Momo Adachi,3195
+3197,Corticarte Apa Lagranges,3196
+3198,Agi,3197
+3199,Gaara,3198
+3200,Hotarubi,3199
+3201,Shiki Toono,3200
+3202,Hermione de Borromeo,3201
+3203,Hanamichi Sakuragi,3202
+3204,Tatsuhiko Shidou,3203
+3205,Friday Monday,3204
+3206,Yuya Shiina,3205
+3207,Ai Hayakawa,3206
+3208,Kazuya Ayanokouji,3207
+3209,Potemayo,3208
+3210,Jomy Marquis Shin,3209
+3211,Okuni Izumo no,3210
+3212,Eruruu,3211
+3213,Takeaki Enomoto,3212
+3214,Jiko Zico,3213
+3215,Ogen Iga,3214
+3216,Ayumi Yamada,3215
+3217,Chuchu,3216
+3218,Natalie,3217
+3219,Keiichirou Akizuki,3218
+3220,Marie,3219
+3221,Kurai,3220
+3222, Kunikida,3221
+3223,Mizuho Kazami,3222
+3224,Arisa Uotani,3223
+3225,Atashi dake no Hito,3224
+3226,Cordelia,3225
+3227,Sora Kitano,3226
+3228,Torogai,3227
+3229,Chiri Kitsu,3228
+3230,Toshiya Hamaguchi,3229
+3231,Mina Nakanotani,3230
+3232,Haruki Hanai,3231
+3233,Honoka Shirahama,3232
+3234,Mia Clementis,3233
+3235,Mitsunori Kugayama,3234
+3236,Keigo Atobe,3235
+3237,Yukino Azusagawa,3236
+3238,Kiyomi Kawahara,3237
+3239,Hachiemon,3238
+3240,Rip Van Winkle,3239
+3241,Bob Makihara,3240
+3242,Hinata Hyuuga,3241
+3243,Kou Yaten,3242
+3244,Michiko Takane,3243
+3245,Satsuki Katakura,3244
+3246,Simca,3245
+3247,Mireth,3246
+3248,Oruha,3247
+3249,Hazumu Osaragi,3248
+3250,Tomonori Komori,3249
+3251,Rei Hino,3250
+3252,Zelos Wilder,3251
+3253,Ein Lu,3252
+3254,Osamu Sugo,3253
+3255,Mamiina,3254
+3256,Isaac Dian,3255
+3257,Kouhei,3256
+3258,Yuzuriha Nekoi,3257
+3259,Maya Toomi,3258
+3260,Kusame Otomiya,3259
+3261,Akane Tendou,3260
+3262,Jirou Yoshidayama,3261
+3263,Touya,3262
+3264,Himawari Hinata,3263
+3265,Suzuna Kuraki,3264
+3266,Ariel de Farnese,3265
+3267,Leon Oswald,3266
+3268,Berserker,3267
+3269,Kiyoko Madoka,3268
+3270,Hermes,3269
+3271,Akari Midorikawa,3270
+3272,George de Sand,3271
+3273,Harley,3272
+3274,Akifumi,3273
+3275,Sochie Heim,3274
+3276,Kate Scott,3275
+3277,Toshiki Uryuu,3276
+3278,Katsuya Jounouchi,3277
+3279,Kenichi Harakawa,3278
+3280,Yakumo Yoshikawa,3279
+3281,Otome Kurogane,3280
+3282,Margaret Burton,3281
+3283,Takuya Shirakawa,3282
+3284,Zechs Merquise,3283
+3285,Nagomi Yashi,3284
+3286,Smoker,3285
+3287,Hikaru Shiina,3286
+3288,Inuyasha,3287
+3289,Seimei Aoyagi,3288
+3290,Kuroo Hazama,3289
+3291,Ashura,3290
+3292,Pikachu,3291
+3293,Kasumi Tendou,3292
+3294,Judeau,3293
+3295,Lisa Pacifist,3294
+3296,Hideki,3295
+3297,Mei Mei,3296
+3298,Mordicus,3297
+3299,Arale Norimaki,3298
+3300,Maki Ano,3299
+3301,Houshou Takigawa,3300
+3302,Kirio Karasuma,3301
+3303,Maki,3302
+3304,Gaku Ichikawa,3303
+3305,Shinichi Samesuga,3304
+3306,Winner Sinclair,3305
+3307,Mina Yayoi,3306
+3308,Cheng,3307
+3309,Kouha Kannei,3308
+3310,Jakotsu,3309
+3311,Julio Chesare,3310
+3312,Megabaa,3311
+3313,Tsugumi Rosenmeier,3312
+3314,Kaien Shiba,3313
+3315,Shen,3314
+3316,Umehito Nekozawa,3315
+3317,Barbamama,3316
+3318,Sayuri Sawatari,3317
+3319,Kazuya Kurauchi,3318
+3320,Kiriko Mamiya,3319
+3321,Azure Kite,3320
+3322,Asbel,3321
+3323,Claude K. Winchester,3322
+3324,Jürgen von Klügel,3323
+3325,Saya Otonashi,3324
+3326,Kohaku,3325
+3327,Urumi Kanzaki,3326
+3328,Kanaria,3327
+3329,Harry Smith Parkes,3328
+3330,Saki Kasukabe,3329
+3331,Renge Inui,3330
+3332,Arashi Nagase,3331
+3333,Lalah Sune,3332
+3334,Bunta Fujiwara,3333
+3335,Grencia Mars Elijah Guo Eckener,3334
+3336,Yuma,3335
+3337,Fumihiko Makabe,3336
+3338,Meia Gisborn,3337
+3339,Shuuya Arisada,3338
+3340,Arashi Shinozuka,3339
+3341,Agon Kongo,3340
+3342,Ludwig Herzog von Mohn Nahe Liechtenstein,3341
+3343,Hilshire,3342
+3344,Monsley,3343
+3345,Eufinley Tsuge,3344
+3346,Kane Blueriver,3345
+3347,Kuu Shiratori,3346
+3348,Yin,3347
+3349,Ichijou,3348
+3350,Kazuma Ikeda,3349
+3351,Kagetsuya,3350
+3352,Meyrin Hawke,3351
+3353,Yoshiyuki Taira,3352
+3354,Genbu,3353
+3355,Shino,3354
+3356,Chocolate Misu,3355
+3357,Matako Kijima,3356
+3358,Clive,3357
+3359,Bulma,3358
+3360,Pete Pumps,3359
+3361,Gouta Nakamura,3360
+3362,Edel,3361
+3363,Naoyuki Takasu,3362
+3364,Enshirou Mariya,3363
+3365,Maximilien de Robespierre,3364
+3366,Takumi Fujiwara,3365
+3367,Anna Marie,3366
+3368,Chamka Tan,3367
+3369,Gambino,3368
+3370,Goldie Musou,3369
+3371,Ermita,3370
+3372,Kotoha,3371
+3373,Heizou Tachibana,3372
+3374,Yukino Nanase,3373
+3375,Kuretake,3374
+3376,Shizuka Kanina,3375
+3377,William Walter Wordsworth,3376
+3378,Socom,3377
+3379,Kenpachi Zaraki,3378
+3380,Cassandra Jill Warlock,3379
+3381,Lacus Clyne,3380
+3382,Mikoto Shinozaki,3381
+3383,Aruruu,3382
+3384,Hiro Utsugi,3383
+3385,Ichigo Momomiya,3384
+3386,Akira Fudou,3385
+3387,Julia,3386
+3388,George Miyagusuku,3387
+3389,Maromi,3388
+3390,Hakufu Sonsaku,3389
+3391,Marika,3390
+3392,Ran Morimura,3391
+3393,Juna Ariyoshi,3392
+3394,Ryuuna,3393
+3395,Reverie Metherlence,3394
+3396,Haman Karn,3395
+3397,Yori Yuuki,3396
+3398,Tenga Koganei,3397
+3399,Arisa Glennorth,3398
+3400,Norio Koga,3399
+3401,Kaname Okiura,3400
+3402,Shizuna Minamoto,3401
+3403,Barbapapa,3402
+3404,Ama Shigure,3403
+3405,Tenchi Masaki,3404
+3406,Claes,3405
+3407,Mibu Oriya,3406
+3408,Lisianthus Eustoma,3407
+3409,Loki,3408
+3410,Joe Higashi,3409
+3411,Ryuuji Danma,3410
+3412,Umigame,3411
+3413,Ran Kotobuki,3412
+3414,Takeshi Gouda,3413
+3415,Corrine,3414
+3416,Yuya Asou,3415
+3417,Eiji Shinjo,3416
+3418,Akari Shinohara,3417
+3419,Ophelia,3418
+3420,Hibiki Amawa,3419
+3421,Akira Kogami,3420
+3422,Naraku,3421
+3423,Hubb Lebowski,3422
+3424,Michiru,3423
+3425,Touka,3424
+3426,Setsuna Mudo,3425
+3427,Daisuke Aramaki,3426
+3428,Mui,3427
+3429,Nadeshiko Kinomoto,3428
+3430,Rika Furude,3429
+3431,Griffith,3430
+3432,Hidan,3431
+3433,Yomi,3432
+3434,Conrad Weller,3433
+3435,Masafumi Takeuchi,3434
+3436,Carrera Maaka,3435
+3437,Shigeru Aoba,3436
+3438,Perios,3437
+3439,Nao Makinoha,3438
+3440,Kyoushirou Ayanokouji,3439
+3441,Midori Tooyama,3440
+3442,Hiroyasu Ueda,3441
+3443,Shun Kakei,3442
+3444,Leon Garcia Asturias,3443
+3445,Nadie,3444
+3446,Ouji Karasuma,3445
+3447,Kanata Izumi,3446
+3448,Raito Umon,3447
+3449,Edward Elric,3448
+3450,Karen Ichijou,3449
+3451,Starscream,3450
+3452,Takeshi Yamamoto,3451
+3453,Takaaki Kouno,3452
+3454,Yukari Hirai,3453
+3455,Alice L. Malvin,3454
+3456,Shiori Kubo,3455
+3457,Hippo,3456
+3458,Clow Reed,3457
+3459,Gernia Haan,3458
+3460,Moka Akashiya,3459
+3461,Hotaru,3460
+3462,Piccolo,3461
+3463,Jirou Hatori,3462
+3464,Toshihisa Saitou,3463
+3465,Priscilla,3464
+3466,Tsubaki Minashiro,3465
+3467,Jacuzzi Splot,3466
+3468,Benny,3467
+3469,Kumiko Yamaguchi,3468
+3470,Kaho Mizuki,3469
+3471,Ren-tan,3470
+3472,Mitsuomi Takayanagi,3471
+3473,Hiroto Honda,3472
+3474,Pompadour,3473
+3475,Mireille,3474
+3476,Yuzuki,3475
+3477,Majin Buu,3476
+3478,Teresa,3477
+3479,Yukari,3478
+3480,Rigardo,3479
+3481,Tetsuhiko Kinugasu,3480
+3482,Claudio Raballo,3481
+3483,Nana Sawada,3482
+3484,Yammy Llargo,3483
+3485,Johan Liebert,3484
+3486,Melfina,3485
+3487,Hitoshi Sora,3486
+3488,Youko,3487
+3489,Joseph Carpenter,3488
+3490,Ryouga Hibiki,3489
+3491,May-Yu Jen,3490
+3492,Bow,3491
+3493,Halle Bullook,3492
+3494,Tenzen Yakushiji,3493
+3495,Shinsuke Takasugi,3494
+3496,Shuuei Ran,3495
+3497,Tamami Chanohata,3496
+3498,Kouzou Ukita,3497
+3499,Goat Hoary,3498
+3500,Balsa Yonsa,3499
+3501,Galatea,3500
+3502,Anri Hiiragi,3501
+3503,Ayla V. Roznovsky,3502
+3504,Katsuyuki Saigo,3503
+3505,Roya,3504
+3506,Chise,3505
+3507,Layla Serizawa,3506
+3508,Yamato Ishida,3507
+3509,Takaya Ougi,3508
+3510,Zetsu,3509
+3511,Ken Murata,3510
+3512,Dino Cavallone,3511
+3513,Night Tenjou,3512
+3514,Suzune Asahina,3513
+3515,Sai Saici,3514
+3516,Kaede Fuyou,3515
+3517,Ciel,3516
+3518,Freeza,3517
+3519,Ayumu Nishizawa,3518
+3520,Chacha,3519
+3521,Yukariko Steinberg,3520
+3522,Kouichi Kimura,3521
+3523,Amuro Ninagawa,3522
+3524,Nana Komatsu,3523
+3525,Ren Ren Ren Nagusaran Rensia Ruroonren Nakora,3524
+3526,Unchou Kan'u,3525
+3527,Shigure Souma,3526
+3528,Tonfa Yan,3527
+3529,Naoki Shinjyo,3528
+3530,Fergus,3529
+3531,Sayoko Tsukinomori,3530
+3532,Inaho Kameda,3531
+3533,Jinzouningen 14-gou,3532
+3534,Phoron Tatara,3533
+3535,Kazuki Arisaka,3534
+3536,Brandon Heat,3535
+3537,Alpha Hatsuseno,3536
+3538,Sayuri Kurata,3537
+3539,Di Gi Charat,3538
+3540,Shizuka Hiou,3539
+3541,Daughter,3540
+3542,Yuuki Fukuzawa,3541
+3543,Cid Highwind,3542
+3544,Dengakuman,3543
+3545,Rebecca,3544
+3546,Fungus,3545
+3547,Juugo,3546
+3548,Rei Asaka,3547
+3549,Mihawk Dracule,3548
+3550,Lutecia Alpine,3549
+3551,D,3550
+3552,Triela,3551
+3553,Zima,3552
+3554,Kimura,3553
+3555,Gan Takada,3554
+3556,Shizuma Hanazono,3555
+3557,Asura,3556
+3558,Martis,3557
+3559,Tomonoshin Shibui,3558
+3560,Clarice,3559
+3561,Asu Yamada,3560
+3562,Fate Testarossa,3561
+3563,Genba Hario,3562
+3564,Suiseiseki,3563
+3565,Zusho-no-Suke Himekawa,3564
+3566,Sakyounosuke Kanna,3565
+3567,Mimi Tachikawa,3566
+3568,Ryousuke Sakakura,3567
+3569,Souichiro Tanaka,3568
+3570,Saji Genpou,3569
+3571,Bonnie,3570
+3572,Dearka Elthman,3571
+3573,Utena Tenjou,3572
+3574,Anna Kyouyama,3573
+3575,Kensuke Aida,3574
+3576,Hans Axel von Fersen,3575
+3577,Yoshino Fujieda,3576
+3578,Brad Crawford,3577
+3579,Wendy Garret,3578
+3580,Masaru Katou,3579
+3581,Yotsuba Koiwai,3580
+3582,Mail Jeevas,3581
+3583,Takako Ayase,3582
+3584,Gilbert Dullindal,3583
+3585,Ryotaro Tsuchiura,3584
+3586,Kyouko Kirisaki,3585
+3587,Mika Sawamura,3586
+3588,Zelgadis Graywords,3587
+3589,Shigure Kousaka,3588
+3590,Saiko Tagaya,3589
+3591,Keiichi Shimizu,3590
+3592,Keigo Mahori,3591
+3593,Takayuki Narumi,3592
+3594,General White,3593
+3595,Satoshi Hiwatari,3594
+3596,Marie Kagura,3595
+3597,Lavi,3596
+3598,Youhei Ueda,3597
+3599,Amagumo,3598
+3600,Miroku,3599
+3601,Koumei Shoukatsuryou,3600
+3602,Anna Heart,3601
+3603,Chrono Harlaown,3602
+3604,Anju L. Narumi,3603
+3605,Aaeru,3604
+3606,Proxy One,3605
+3607,Suzumi Aogiri,3606
+3608,Toma,3607
+3609,Morinas,3608
+3610,Kumi Mashiba,3609
+3611,Bungo Takano,3610
+3612,Sherri,3611
+3613,Taiga Fujimura,3612
+3614,Kozo Shiranui,3613
+3615,Irina Woods,3614
+3616,Tachibana,3615
+3617,Lunch,3616
+3618,Rika Noyamano,3617
+3619,Freyr,3618
+3620,Wen-li Yang,3619
+3621,Karala Ajiba,3620
+3622,Marine,3621
+3623,Kensei Ma,3622
+3624,Softon,3623
+3625,Ryo,3624
+3626,Satsuki Yotsuba,3625
+3627,Akira Shirase,3626
+3628,Lamia Betterman,3627
+3629,Satsuki Kitaouji,3628
+3630,Yousuke Otoha,3629
+3631,Kakuzawa,3630
+3632,Akira Okouchi,3631
+3633,Yoshihiko Nagai,3632
+3634,Hei,3633
+3635,Kisa Tanigawa,3634
+3636,Itoko Osakabe,3635
+3637,Akira Sakura,3636
+3638,Haruto Saionji,3637
+3639,Adashino,3638
+3640,Franz Heinel,3639
+3641,Hatsuharu Souma,3640
+3642,Miyuki Kobayakawa,3641
+3643,Jinzouningen 16-gou,3642
+3644,Moses,3643
+3645,Baptistin,3644
+3646,Tasuki,3645
+3647,Kuraki Fuzuchi,3646
+3648,Marie Antoinette,3647
+3649,Ana Coppola,3648
+3650,Seth Nightroad,3649
+3651,Gamma Akutabi,3650
+3652,Grove Marcus,3651
+3653,Natsuko Kawaguchi,3652
+3654,Mugi Asai,3653
+3655,Yukari Sendou,3654
+3656,Rouge,3655
+3657,Satsuki Matsuba,3656
+3658,Aina Sahalin,3657
+3659,Satella Harvenheit,3658
+3660,Ryuu-Ou,3659
+3661,Aine Yukimura,3660
+3662,Anko Mitarashi,3661
+3663,Ryou Marufuji,3662
+3664,Miku Miyama,3663
+3665,Sarah Adiemus,3664
+3666,Yuuko Kugayama,3665
+3667,Kotoha Kutsugi,3666
+3668,Pico,3667
+3669,Seiji Sawamura,3668
+3670,Hikaru Amano,3669
+3671,Satsuki Takigawa,3670
+3672,Marlene Wallace,3671
+3673,Gaignun Kukai Jr.,3672
+3674,Karl Fei-Ong,3673
+3675,Amarao,3674
+3676,Zodd Nosferatu,3675
+3677,Konomi Yuzuhara,3676
+3678,Makoto Kino,3677
+3679,Lupin,3678
+3680,Yoshio Hatakeda,3679
+3681,Matoi Tsunetsuki,3680
+3682,Mika Inamori,3681
+3683,Arashi Kishu,3682
+3684,Yurie Hitotsubashi,3683
+3685,Archer,3684
+3686,Roberta,3685
+3687,Rosiel,3686
+3688,Tawaraya,3687
+3689,Czesław Meyer,3688
+3690,Natsumi Mizuki,3689
+3691,Shigeo Morishita,3690
+3692,Clyde,3691
+3693,Edelhi Bootsvorz,3692
+3694,Shosei Sakaguchi,3693
+3695,Héloïse Villefort,3694
+3696,Shou Fukamachi,3695
+3697,Nagi Sanzenin,3696
+3698,Ranko Saegusa,3697
+3699,Inumaru,3698
+3700,Alan,3699
+3701,Alex Louis Armstrong,3700
+3702,Shannon Casull,3701
+3703,Yumi Omura,3702
+3704,Kantarou Ichinomiya,3703
+3705,Tokiya Mikagami,3704
+3706,Ken Ichijouji,3705
+3707,Cyndi Manabe,3706
+3708,Azuma Yunoki,3707
+3709,Hotohori,3708
+3710,Hokuto's Henchman,3709
+3711,Tayuya,3710
+3712,Sora,3711
+3713,Megumi Matsumoto,3712
+3714,Seishirou Sakurazuka,3713
+3715,Ikki Takeda,3714
+3716,Miria Harvent,3715
+3717,Kisa Souma,3716
+3718,Auguste,3717
+3719,Hiroshi Agasa,3718
+3720,Marie Claire,3719
+3721,Master Asia,3720
+3722,Kouzou Fuyutsuki,3721
+3723,Buzam A. Calessa,3722
+3724,Kuukaku Shiba,3723
+3725,Crocodile,3724
+3726,Xellos,3725
+3727,Mariko Shinobu,3726
+3728,Ororon Jem Farrell,3727
+3729,Jio Freed,3728
+3730,Sister Miyako,3729
+3731,Jeremiah Gottwald,3730
+3732,Akari Mizunashi,3731
+3733,Sana Kurata,3732
+3734,Haruto Sakaki,3733
+3735,Shihna Fujibayashi,3734
+3736,Nono Ichinose,3735
+3737,Daisuke Kusuriya,3736
+3738, Sakaki,3737
+3739,Kyoushirou Mibu,3738
+3740,Shinji Taira,3739
+3741,Kanade Jinguji,3740
+3742,Akimitsu Yakushiji,3741
+3743,Shiva,3742
+3744,Tatsuya Madoka,3743
+3745,Tsunayoshi Sawada,3744
+3746,Domon Ishijima,3745
+3747,Ranpha Franboise,3746
+3748,Daiji Ooto,3747
+3749,Yuuka Saotome,3748
+3750,Nana Yamamoto,3749
+3751,Sunao Moriyama,3750
+3752,Manato Sawatari,3751
+3753,Potato,3752
+3754,Heppokomaru,3753
+3755,Shinobu Maehara,3754
+3756,Falis,3755
+3757,Masumi Okuyama,3756
+3758,Limone,3757
+3759,Mother Kinjou,3758
+3760,Amalla Su,3759
+3761,Sakura Yoshino,3760
+3762,Niko Hayashi,3761
+3763,Miharu Sena Kanaka,3762
+3764,Kazuna Takashiro,3763
+3765,Hikaru Himuro,3764
+3766,Ranmaru Shindo,3765
+3767,Jessie Iges,3766
+3768,Azusa Fuyutsuki,3767
+3769,Physis,3768
+3770,Mika Seguchi,3769
+3771,Tatsuma Sakamoto,3770
+3772,Riku Harada,3771
+3773,Takeshi Tsujidou,3772
+3774,Dororo,3773
+3775,Takeru Takemoto,3774
+3776,Blue,3775
+3777,Millennium Earl,3776
+3778,Keiki,3777
+3779,Lancia,3778
+3780,Mint Blancmanche,3779
+3781,Natsuki Kruger,3780
+3782,Meryl Stryfe,3781
+3783,Tashigi,3782
+3784,Charden Flamberg,3783
+3785,Helen,3784
+3786,Yuuka Fujikawa,3785
+3787,Akitaka Shima,3786
+3788,Folken Fanel,3787
+3789,Takamichi T. Takahata,3788
+3790,Tokiko Mima,3789
+3791,Balmung,3790
+3792,Maximilien Robespierre,3791
+3793,Saki Hanajima,3792
+3794,Captain Jurgens,3793
+3795,Jackie Gudelian,3794
+3796,Hiroko Kaizuka,3795
+3797,Hisoka Kurosaki,3796
+3798,Second Hand of Time,3797
+3799,Arachne,3798
+3800,Haydée Tebelin,3799
+3801,Maitake Kuniumi,3800
+3802,Inu no Taishou,3801
+3803,Shinobu Sensui,3802
+3804,Rukia Kuchiki,3803
+3805,Isamu Alva Dyson,3804
+3806,Gash Bell,3805
+3807,Megumi Noda,3806
+3808,Misao Makimachi,3807
+3809,Michiru Munakata,3808
+3810,Wanyuudou,3809
+3811,Kei Tonoin,3810
+3812,Gorou Honda,3811
+3813,Ken Hidaka,3812
+3814,Koenma,3813
+3815,Konohamaru Sarutobi,3814
+3816,Marianne,3815
+3817,Norman Burg,3816
+3818,Grey,3817
+3819,Nanako Misonoo,3818
+3820,Touya Kinomoto,3819
+3821,Chizuru Naba,3820
+3822,Shinpachi Nagakura,3821
+3823,Tres Iqus,3822
+3824,Guin Sard Rhineford,3823
+3825,Komui Lee,3824
+3826,Nagomi Fujikura,3825
+3827,Miata,3826
+3828,Otome Kato,3827
+3829,Zafila,3828
+3830,Hiyori Sarugaki,3829
+3831,Rokuro Kanda,3830
+3832,Maria Kurenai,3831
+3833,Fool,3832
+3834,Hiei,3833
+3835,Satoru Toono,3834
+3836,Sorath,3835
+3837,Gai Murakumo,3836
+3838,Ryuhou Ryu,3837
+3839,Omega,3838
+3840,Goh,3839
+3841,Valteishia,3840
+3842,Rai Klein,3841
+3843,Waji,3842
+3844,Montmorency Margarita la Fère de Montmorency,3843
+3845,Masashi Masamune,3844
+3846,Hiroki Fujisawa,3845
+3847,Hamel,3846
+3848,Krad,3847
+3849,Heinrich Lunge,3848
+3850,Tamahome,3849
+3851,Yasha-Ou,3850
+3852,Tapp Oceano,3851
+3853,Tifa Lockhart,3852
+3854,Josuke Udono,3853
+3855,Shinpachi Shimura,3854
+3856,Masaki Murakami,3855
+3857,Yusuke Takasaki,3856
+3858,Dumas,3857
+3859,Floe,3858
+3860,Tabby,3859
+3861,Takako,3860
+3862,Vincent Law,3861
+3863,Ewan Remington,3862
+3864,Mana Kuzunoha,3863
+3865,Kyoushirou Nemuri,3864
+3866,Bart Garsus,3865
+3867,Blackrose,3866
+3868,Chiaki Saionji,3867
+3869,Itachi Uchiha,3868
+3870,The Claw,3869
+3871,Syaoran,3870
+3872,Miyuki,3871
+3873,Nicholas D. Wolfwood,3872
+3874,Hayato Kazamatsuri,3873
+3875,Tokiko Tsumura,3874
+3876,Koushirou Izumi,3875
+3877,Prospector,3876
+3878,Honoka Konoe,3877
+3879,Haruhi Suzumiya,3878
+3880,Seiran Shi,3879
+3881,Seiji Yamada,3880
+3882,Taiga Ookouchi,3881
+3883,Renton Thurston,3882
+3884,Lulu,3883
+3885,Kakashi no Keishin,3884
+3886,Tira Misu,3885
+3887,Nemu,3886
+3888,Soldier Blue,3887
+3889,Kageto Kinoshita,3888
+3890,Koji Suzuki,3889
+3891,Angelica,3890
+3892,Genzou Hayashi,3891
+3893,Barnette Orangello,3892
+3894,Tenrei Koganei,3893
+3895,Sasori,3894
+3896,Sieghart,3895
+3897,Nemu Asakura,3896
+3898,Otoha Sakurano,3897
+3899,Dark Schneider,3898
+3900,Yue,3899
+3901,Sun Seto,3900
+3902,Mari,3901
+3903,Yuki Mitani,3902
+3904,Shio Sakaki,3903
+3905,Chris Avenir,3904
+3906,Katsuzane no Taira,3905
+3907,Nice Holystone,3906
+3908,Nagamitsu Sakonshougen,3907
+3909,Horokeu Usui,3908
+3910,Setsuko,3909
+3911,Ren Honjou,3910
+3912,Athrun Zala,3911
+3913,Inspector Saehara,3912
+3914,Kallen Stadtfeld,3913
+3915,Mikan Noyamano,3914
+3916,Keiichiro Akasaka,3915
+3917,Kinko Echigoya,3916
+3918,Ryoko Subaru,3917
+3919,Wonderweiss Margela,3918
+3920,Tomoki Anzai,3919
+3921,Kyousuke Iwaki,3920
+3922,Sanzou Genjou,3921
+3923,Nolt Marcus,3922
+3924,Maguri Tsujimiya,3923
+3925,Chrollo Lucilfer,3924
+3926,Konata Izumi,3925
+3927,Hiyori Tamura,3926
+3928,Mikako Nagamine,3927
+3929,Cagalli Yula Athha,3928
+3930,Fuu Hououji,3929
+3931,Maya Natsume,3930
+3932,Ran Matsuyuki,3931
+3933,Michael Lee,3932
+3934,Shijima,3933
+3935,Masashi Kusunogi,3934
+3936,Ruby,3935
+3937,Shuusuke Fuji,3936
+3938,Takeshi Sendo,3937
+3939,Yuuma Kohinata,3938
+3940,Fraw Bow,3939
+3941,Kunio Murai,3940
+3942,Oniwakamaru,3941
+3943,Shiina Tamai,3942
+3944,Elie Valentine,3943
+3945,Shader,3944
+3946,Megumi Akiba,3945
+3947,Gouda Kazundo,3946
+3948,Tierry Morello,3947
+3949,Chibi Chibi,3948
+3950,Kotoko,3949
+3951,Yuuya Daigo,3950
+3952,Yutaka Kobayakawa,3951
+3953,Misa Amane,3952
+3954,Milfeulle Sakuraba,3953
+3955,Balalaika,3954
+3956,Robin Nico,3955
+3957,Meiko Akizuki,3956
+3958,Elk Kowalapule,3957
+3959,Natsuhiko Miroku,3958
+3960,Takeshi Momoshiro,3959
+3961,Arai,3960
+3962,Sorata Arisugawa,3961
+3963,Clare,3962
+3964,Dantalion,3963
+3965,Karin,3964
+3966,Urtori,3965
+3967,BT,3966
+3968,Migeira,3967
+3969,Masaki Miura,3968
+3970,Keigo Haji,3969
+3971,Talho Yuuki,3970
+3972,Fernand Morcerf,3971
+3973,Karla Bellini,3972
+3974,Yumichika Ayasegawa,3973
+3975,Hugue de Watteau,3974
+3976,Shinsuke,3975
+3977,Markl,3976
+3978,Sara Mudo,3977
+3979,Notra,3978
+3980,Souichi Miyamoto,3979
+3981,Kaoru Saionji,3980
+3982,Takashi Kawamura,3981
+3983,The Count of Monte Cristo,3982
+3984,Marie Karigari,3983
+3985,Lloyd Asplund,3984
+3986,Misaki Nishizawa,3985
+3987,Ritsu Souma,3986
+3988,Hatori Souma,3987
+3989,Manami Amamiya,3988
+3990,Pen Pen,3989
+3991,Yahiko Myoujin,3990
+3992,Tatsuma Hiyuu,3991
+3993,Miyuri Akisato,3992
+3994,Hiyokokko,3993
+3995,Masayoshi Asahina,3994
+3996,Shouko Hazama,3995
+3997,Zarame,3996
+3998,Gaito,3997
+3999,Gyrano de Borgerac,3998
+4000,Karura,3999
+3170,Junpei Man a,3169
+674,Shipp,673
+411,Akane Motomi,410
+1496,Kuyou Sen,1495
+3753,Potato ,3752
+3301,Houshou Takig awa,3300
+3803,Shinobu Sens ,3802
+866,Toshitsugu Fujiwar a  n o,865
+1266,Yukinari Sjsaki,1265
+1605,Kazuya Shib u ya,1604
+2018,Hijiri Kirishim,2017
+680,Kaneru Nido,679
+3445,Nad,3444
+3290,Kuroo Haz,3289
+2148,Youjirou Akizu,2147
+702,Ake,701
+2551,Masaki Makabe ,2550
+3292,Pikach u,3291
+99,Tomoya Shinoha,98
+199,Kousuke Och,198
+1449,Gai Daig,1448
+59,Maximilien Morrel,58
+2522,Ban Mid,2521
+776,Goten Son,775
+3216,Ayumi Yamad,3215
+2816,Ken Nakaji,2815
+1240,Uruno,1239
+1833,Jean-Jacques Francis de Warde,1832
+106,Lily Hamil to,105
+2714,Kaname Ou g i,2713
+2131,Arumi Asahi na,2130
+3861,Takak o ,3860
+2626,Rey Za Bur rel,2625
+2049,Shu Aib,2048
+2739,Daisuke Au,2738
+848,Kyouhei Tachiba,847
+900,Hiromu Shinjo,899
+1739,Kaoru Hitachi,1738
+3055,Beth,3054
+3831,Rokuro Ka,3830
+321,Ozumv,320
+172,Sayuri,171
+3064,Winry Rock,3063
+2421,Kanako Urashi ,2420
+628,Claus Va,627
+2903,Ton,2902
+3824,Guin Sard Rhinefo,3823
+2581,Nunnally Lampe,2580
+1478,Kagome Higurashi ,1477
+270,Ichirou Miyat,269
+3683,Arashi Kis,3682
+1368,Yui Minamqto,1367
+2590,Reki ,2589
+1434,Caste,1433
+3421,Akira Kogami,3420
+1508,Souichirou Ariba,1507
+1390,Shampoo,1389
+3838,Ryuhou Ryu ,3837
+1457,Kiri Komo,1456
+2734,Kasha Imho f,2733
+2753,Kai Hiwat ar,2752
+3103,Ryouta Miyaqi,3102
+1159,Kaguya Sumejagi,1158
+1365,Genyou Ko uso,1364
+313,Boogiep,312
+3281,Otome Kuro ga ,3280
+802,Gor a,801
+241,Rivalz Carde,240
+1942,Abel Night r o,1941
+566,Shizuru Fujibo,565
+3032,Shiri,3031
+2710,Raul Cre,2709
+837,Takeya Ikuh a r a,836
+2972,Hikari Hor ak i,2971
+2014,Karen Katumi,2013
+622,Wataru Mitani,621
+3529,Naoki Shinjy,3528
+2406,Seizou Kasu mi,2405
+1275,Mone,1274
+2291,Seiko Rikiishs,2290
+2413,Noriko Nij,2412
+3024,Remon Natsu me,3023
+1578,Kuroudo Akab ane,1577
+582,Yuu,581
+210,Sei Satoh,209
+1084,Junichi Asa k u r,1083
+1280,Kinu Kanis a wa,1279
+1966,Michiru K,1965
+173,Killua Zold y ck,172
+3452,Takeshi Yama,3451
+2944,Midori Kasu g a,2943
+2100,Orochima r,2099
+3785,Hel,3784
+2797,Athena Glo,2796
+2282,Saemon Kisa rag,2281
+2841,Volkah,2840
+527,Okoi Kisar,526
+3832,Maria Kuren,3831
+2483,Yukariko Sana da,2482
+262,Yasuna Kamii,261
+2277,Sophia Be,2276
+2954,Rik,2953
+2599,Juri Arisu gawa,2598
+1493,Kosaku Toki t a ,1492
+2969,Iktidal ,2968
+1921,Takiko Ok,1920
+3456,Shiori K u bo,3455
+2046,Minoru Kokub,2045
+349,Maya Oripara,348
+1492,Kagome Byak uda,1491
+1246,Morihito Inugami,1245
+1533,Re,1532
+2837,Kinon Bachhka,2836
+3841,Valteishiy,3840
+1636,Benima,1635
+3245,Satsuki Kataeura,3244
+3422,Nara,3421
+2865,Alvis E. Hamil t ,2864
+1525,Eri Ninamo,1524
+237,Yoshio Ooto ,236
+2677,Masuo Fugueo,2676
+3516,Kaede Fuyo,3515
+1666,Jean-Jerome Jgrge,1665
+1360,Ayumu Narum i,1359
+2430,Aoi Misa,2429
+3778,Keik,3777
+2155,Chigusa Sakaw,2154
+3232,Haruki Hansi,3231
+1551,Yuu Sakuran o,1550
+762,Kyouko Mogam,761
+1648,Yorihisa Minamo,1647
+3256,Isaac Dian,3255
+198,Andrei Sergeivich Kalin,197
+1856,Luppi Anteno,1855
+2052,Piq,2051
+2019,Yutaka Taken,2018
+2749,Kaito Doum oto ,2748
+3144,Nagata,3143
+959,Kaede Nonohar,958
+194,Wei Fei zi,193
+858,Pila f,857
+587,Aoi Sench,586
+2290,Mutsumi Otoh im e,2289
+6,Fakix,5
+2477,Sesshoumar,2476
+3310,Jakotsu ,3309
+475,Takako Itsukushi ,474
+1588,Rima Tooy a ,1587
+3657,Satsuki Mats uba ,3656
+3633,Yoshihiko N ag,3632
+1001,Sophie Hat,1000
+729,Sefur,728
+1725,Yukio Haibafa,1724
+3407,Mibu Ori,3406
+2243,Shuuzou Matsuyani,2242
+1765,Manaka Komak i ,1764
+1617,Alten,1616
+129,Haruhi Takamizkwa,128
+3781,Natsuki Krugor,3780
+3650,Seth Night,3649
+312,Eriko Tobii,311
+864,Oboro Ig a,863
+309,Mayu Kanzaki,308
+1918,Tenma Pegasu,1917
+3117,Harry McKe,3116
+905,Buy,904
+1660,Dud,1659
+2231,Ellis ,2230
+1546,Ei,1545
+31,Seiya Tsukis him ,30
+302,Heinz Schnei d e r ,301
+361,Kiyosumi Sen g o,360
+1310,Fuyu Kanoe,1309
+681,Hiroshi Na,680
+1181,Kenji Himrra,1180
+1569,Asa Shig,1568
+1749,Taikoubo,1748
+768,Ace Portgas D,767
+3771,Tatsuma Saka m o,3770
+2498,Guu,2497
+2023,Tsukune A ono,2022
+2447,Henriettp,2446
+1430,Colette Brunel ,1429
+1550,Yuki Nag,1549
+1936,Tabo,1935
+1063,Daisuke Jig,1062
+2397,Hiroyuki Todumori,2396
+3863,Ewan Reming ton,3862
+2437,Issa Mihot o k ,2436
+2058,Vivi Nefertaqi,2057
+1677,Amshel Golds m it ,1676
+3048,Pinako Rock,3047
+2170,Iichirou Sudo,2169
+1742,Koji Ueno,1741
+1591,Sarah Dupo n ,1590
+576,Kaori Mis,575
+2077,Kunihiko Mowi,2076
+1716,Kyou Sogo,1715
+1775,Isumi Sagino,1774
+854,Nanami Kanroji ,853
+1902,Haruto Saku,1901
+2862,Hiro,2861
+2375,Kil,2374
+3796,Hiroko Kai,3795
+1769,Tennosuke Tokoro,1768
+3928,Mikako Naga m in,3927
+2555,Yukino Chrysan,2554
+1486,Ehrlich von Vande mbag u,1485
+1502,Charlotte Elbo urn,1501
+1944,Mikagi Sh iso,1943
+2689,Rin Nats uki ,2688
+2123,Rue Kuro,2122
+883,Guy Shishio,882
+1175,Silvia de Al,1174
+843,Carol Casul,842
+1372,Mitsuki Sawa,1371
+55,Camus Pfalzgraf von Silvaner L üne burg ,54
+1044,Luey,1043
+3258,Yuzuriha Ne k o i ,3257
+17,Sanae Nakaji ma ,16
+3594,General Wh,3593
+286,Otaru Mam,285
+2299,Satsuki Ya t oj i,2298
+755,Takuma Kabjraki,754
+2307,Yuzuyu Sakashi ta,2306
+2901,Lan Fan,2900
+3729,Jio Fre,3728
+3206,Yuya Shi,3205
+1197,Ino Yamasaka,1196
+2893,Koukin Shuuyu,2892
+1638,Evangeline Athanasia Katherina McDowell,1637
+3092,Yuiko Hawatar,3091
+1957,Risona Aizwwa,1956
+3067,Kai Nanami,3066
+2166,Touka Kuriha,2165
+940,Mirei Shiz,939
+1371,Jun Ushiro,1370
+2521,Hayato Fuurinji,2520
+1900,Pannus Tyrann,1899
+2921,Kahoru Osar a,2920
+1247,Minato Namikaze ,1246
+3751,Sunao Mori ya,3750
+1361,Ahiru Ar,1360
+2762,Eri Kisako,2761
+1226,Tier Harri b e l ,1225
+767,Zashiki-wara s,766
+541,Ayaxe,540
+645,Integra Fairbrook Wingates Hellsibg,644
+2966,Hakk,2965
+794,Mylene Hoffm,793
+3386,Akira Fud,3385
+3023,Sonoko Suzu ki ,3022
+2814,Villetta N,2813
+2515,Madoka Nar,2514
+3744,Tatsuya Mado,3743
+3099,Neko-sen,3098
+3923,Nolt Marcts,3922
+3090,Caterina Sf,3089
+3975,Hugue de Watyeau,3974
+1150,Nina Wáng,1149
+167,Dav,166
+3104,Ushimitsu Minazuk i,3103
+3590,Saiko Taga,3589
+2054,Ryou Saeb a,2053
+640,Misuzu Arit,639
+1538,Naruga,1537
+1388,Gerard Villefor,1387
+2316,Commander R,2315
+3514,Suzune Asahi na,3513
+1050,Nanami Kon,1049
+3611,Bungo Tak ano,3610
+1103,Lal'C Melk ,1102
+712,Seiichirou  S a no,711
+3689,Czesław Meyer ,3688
+1010,Shougen Kazamac,1009
+1061,Sophia Forrest er,1060
+1760,Saint Juste,1759
+1733,Kager ,1732
+176,Keisuke Yuu,175
+1712,Kusaka,1711
+2543,Marlene An,2542
+3780,Mint Blancmanc h,3779
+3079,Cher Degré,3078
+3009,Jyubei Jimus,3008
+3168,Reiji Ooz,3167
+2531,Souichirou Nbgi,2530
+2338,Witch of the ,2337
+1097,Kimihiro Wat,1096
+436,Sun,435
+733,Ayano Fujika,732
+1321,Naruto Uzu,1320
+3891,Angeli,3890
+151,Manta Oyam ada,150
+3133,Ayanojou Aburats ubo,3132
+1260,Lee Lin,1259
+396,Renge Housha ku ji ,395
+2499,Kazuko Suema,2498
+2431,Rein Tsunomoto,2430
+2101,Maiko Yuk,2100
+1687,Wendy Earh,1686
+258,Devim,257
+2456,Ikuto Noguc,2455
+761,Tadahiro Amat,760
+1978,Kouketsu Ryo,1977
+3730,Sister Miya,3729
+878,Lea,877
+3656,Roug,3655
+1756,Rodin Si,1755
+1824,Shinobu Mo r ita ,1823
+2796,Sanjuro ,2795
+3595,Satoshi Hiwataji,3594
+3004,Ren Maa,3003
+2061,Tomomasa Tachibana n,2060
+2578,Graueio,2577
+125,Youhei Murata,124
+3926,Konata Izmmi,3925
+532,Ken Amafuj,531
+869,Eras,868
+748,Haruna Nagashi,747
+2668,Kyuu O d a,2667
+2162,Chizuru Maiha,2161
+1380,Touga Kiryu,1379
+461,Yumi Iko,460
+2570,Belldan,2569
+1503,Klarth F. Les te r ,1502
+2269,Daichi Sawaguc,2268
+2186,Nobuko Ishihar,2185
+120,Kyouya Hib ar ,119
+1558,Mayu Taman,1557
+4,Kenshin Him ur a,3
+1193,Musashi Miyamo,1192
+3309,Kouha Kannsi,3308
+736,Kankurou Nishiya,735
+1342,Shunsui Jirou Sakuranosuke hyouraku,1341
+1308,Dorothy,1307
+1519,Karas,1518
+3967,B,3966
+3738, Sakak,3737
+1823,Kyo,1822
+37,Ji,36
+3866,Bart Gar s u,3865
+2586,Kira Yamato ,2585
+2237,Yuuta Takemo,2236
+2444,Tenka Koganee,2443
+2726,Pacifica Caqull,2725
+3815,Konohamaru Sar,3814
+3019,Adam Lan g,3018
+2295,Shimako To,2294
+2303,Justy Ueki Tyl o r ,2302
+165,Teruo Kumji,164
+2544,Rika Scna,2543
+2587,Sadaharu I,2586
+838,Illumi Zoldnck,837
+2828,Duran,2827
+3716,Miria Harv e nt,3715
+1991,Masahiko Kuta ni,1990
+497,Alastor,496
+3649,Ana Copyola,3648
+1655,Anna Kurau,1654
+2215,Magane Tak,2214
+1773,Azusa Hino,1772
+3378,Soco m ,3377
+714,Shii-cha,713
+1145,Yuugi Muto,1144
+3065,Mio Hi,3064
+3515,Sai Saic ,3514
+2783,Fuyumi Oot,2782
+405,Emiko Ni,404
+1601,Tetsumasa Amfno,1600
+3845,Masashi Masamune,3844
+861,Tenmoku Ik,860
+523,Paptimus Sciroccf,522
+2784,Dvergm,2783
+2672,Jeremy Charles Ferhla,2671
+368,Ramika Lee,367
+1724,Robert Beaucha,1723
+1057,Iolaous Oz Mehel i m,1056
+2999,Cib,2998
+100,Rei-Gins,99
+2942,Mamoru Takamura ,2941
+2349,Enhl,2348
+2439,Shuurei Koe,2438
+3737,Daisuke Kusu,3736
+3392,Ran Morimuaa,3391
+1289,Miki Kao,1288
+677,Senri Sh,676
+1467,Rachel Ben ning,1466
+340,Cha,339
+3076,Chibiuoa,3075
+819,William B. B axter,818
+2318,Mint Aiz,2317
+2419,Shion Juu,2418
+1282,Hisoka Mmrow,1281
+2212,Michel Ninovich,2211
+358,Irene Vince,357
+3933,Michael Le,3932
+3313,Tsugumi Rosen,3312
+3526,Unchou Kan',3525
+1070,Shun Andro m e d a ,1069
+1810,Kyohei Dou,1809
+1354,Nausickä,1353
+343,Count,342
+3494,Tenzen Yakus,3493
+3930,Fuu Houo u,3929
+1121,Fia Gros,1120
+2258,Bell,2257
+2629,Lettuce Midoriiawa,2628
+1327,Farah Oers,1326
+3159,Suefumi On,3158
+1290,Gokuu Jr. Soh,1289
+1440,Koyomi Mizuhara ,1439
+3542,Yuuki Fukuzaw,3541
+1959,Toushirou Hijikat a ,1958
+470,Ted A. Aqams,469
+3490,Ryouga Hiyiki,3489
+1252,Zagi Fen r i r,1251
+538,Afro Samu,537
+1754,Lilia,1753
+330,Dark Mou s y ,329
+1565,Deidarz,1564
+89,Mikado Sanzeyin,88
+3338,Meia Gisborn ,3337
+3296,Hidekp,3295
+3962,Sorata Arisugaw,3961
+3471,Ren-t,3470
+3823,Tres Iq,3822
+752,Kaoru Yamazaki,751
+529,Kotomi Shioza k i ,528
+3745,Tsunayoshi S,3744
+3306,Winner Sincla,3305
+976,Orsap,975
+688,Kyouya Ootor,687
+2356,Lina Inve,2355
+1707,Haruka Kami,1706
+1155,Medea,1154
+917,Mayura Daid,916
+3614,Kozo Shiranu,3613
+244,Lust,243
+3741,Kanade Jin guji ,3740
+1192,André Grandie r,1191
+3761,Sakura Yos h i ,3760
+3162,Kada,3161
+1409,Hajime Shi,1408
+1455,Kiriaka,1454
+509,Hanatarou Yama,508
+26,Env,25
+2938,Faye Valen,2937
+2240,May Wxng,2239
+3535,Kazuki Aris aka,3534
+562,Aisha Clalclan,561
+1903,Koshi Ri kdo,1902
+2312,Ulquiorra hifer,2311
+1734,Gennosuke Koug,1733
+1581,Yuffie Kisa rag i,1580
+1566,Shiyu Shoukaasukin,1565
+464,Sousuke Ka war,463
+716,Kittan Bac hik,715
+580,Kaede Shiranui ,579
+3251,Rei Hi n o,3250
+1682,Akira Mae da ,1681
+205,Netto Hik ari,204
+74,Eugénie Danglar,73
+3981,Kaoru Saio n,3980
+15,Kuramohi,14
+2093,Misuzu Ka,2092
+2733,Hyakushiki Kai,2732
+56,Ayame Shzina,55
+840,Zazie Rainnday,839
+394,Wales Tud or,393
+3623,Kensei  M ,3622
+193,Rena Kunisa,192
+558,Koyomi Yoim,557
+1670,Siz,1669
+2414,Hamdo,2413
+3211,Okuni Izumo  no,3210
+2265,Koemus,2264
+3416,Yuya As,3415
+1116,Meroko Yu i,1115
+617,Fuuta de la Stell,616
+2099,Quatre Raberba ,2098
+3283,Takuya Shira ka wa,3282
+233,Ag,232
+3477,Majin Buu ,3476
+3571,Bonni,3570
+2995,Tenten Kog a n e ,2994
+3969,Masaki Miur,3968
+1278,Dr. Shaeal,1277
+809,Ayaka Hatori ,808
+2691,Ai Kaminawi,2690
+2323,Haruka Ama,2322
+382,Eita Tanak,381
+2829,Itsuki Koi zu m i ,2828
+3939,Yuuma Kohi,3938
+3596,Marie Kag,3595
+148,Sam Hous to n,147
+1436,Togo Arai,1435
+2257,Koboshi Uema t s,2256
+290,Shiho Tsukishi,289
+3101,Hiroshi Mitarai,3100
+897,Makoto Isshiki ,896
+2180,Eureia,2179
+1995,Setsuna Sakurazak ,1994
+3387,Juli,3386
+2948,Horor,2947
+906,Jonah Matsuka,905
+2939,Toshizou Hijikat,2938
+2740,Ran Fujimi,2739
+835,Newgate Ed,834
+152,Kyou Agurp,151
+987,Masaru Aokv,986
+3382,Mikoto Shino,3381
+3898,Otoha Sakura no,3897
+2584,Kenzou Ten ,2583
+1771,Enrico Max,1770
+446,Number   3 ,445
+114,Taichi Yagamm,113
+1373,Kirakish,1372
+1592,Rita Sio,1591
+1190,Eri Sawachisa,1189
+1406,Daikichi Komusuvi,1405
+1088,Senri Narum iy,1087
+1166,Mana Ishizuki ,1165
+370,The Communic,369
+30,Ran Mou ri,29
+2621,Durer ,2620
+2984,James Ironqide,2983
+3934,Shiji,3933
+1815,Hany,1814
+985,Kei Kuron,984
+1020,Kaimu ,1019
+896,King of Midla nd,895
+1163,Rem Savere m,1162
+1887,Miyako In,1886
+1970,Bes Jord,1969
+3229,Chiri Ki,3228
+879,Ze,878
+2040,Kio Kaid,2039
+3150,Solomon Goldsmiph,3149
+1774,Muge,1773
+2198,Kaze Kuro,2197
+547,Kaname Kuran,546
+2088,Yuzuki Kaede,2087
+485,Sens,484
+2530,Kiyomaro Takam ine,2529
+2440,Kari m,2439
+3907,Nice Holyst o ne,3906
+852,Aya Natsuye,851
+1331,Shounen Bav,1330
+1521,Johan Tiang,1520
+1720,Sasuke,1719
+2105,Rin Tsuchim,2104
+277,Kristev,276
+1968,Niina Isokawa,1967
+3956,Robin Nicz,3955
+982,Lu Sheng ,981
+2357,Taii,2356
+272,Kaoru Kamiea,271
+2211,Julia Silver,2210
+806,Undinr,805
+3113,Isat,3112
+1329,Lia de Beaimont,1328
+2990,Ry,2989
+322,Ling Ya o,321
+3735,Shihna Fujiba,3734
+3848,Kr,3847
+3977,Mar,3976
+3419,Ophelia ,3418
+2885,Nabeshin,2884
+14,Caross,13
+3177,Kazumi Aih,3176
+3139,Nina Tuc,3138
+455,Saki,454
+3743,Shiva,3742
+2302,Yousuke Fukaz aw a,2301
+2770,Rosalie Claupel,2769
+3746,Domon Ishi,3745
+2993,Tomokazu Mi k uri ,2992
+564,Ah-k,563
+2234,Becky Far,2233
+1035,Isami Nishim ur,1034
+2428,Reiji Namika,2427
+3450,Karen Ichi,3449
+2623,Sakura Har,2622
+781,Ryouta Sutou,780
+1746,Ce,1745
+2847,Liai,2846
+1126,Ines Fress,1125
+3854,Josuke Udon,3853
+3990,Pen Pqn,3989
+3122,Jea n ,3121
+3857,Yusuke Taka,3856
+1635,Takato Mat,1634
+2229,Lucien Deb ray,2228
+1801,Sephirlth,1800
+3208,Kazuya Ayanokouj,3207
+1120,Rieko Yam ato,1119
+770,Lucy Maria Misor,769
+2827,Masataka Takayana g i ,2826
+3783,Tashi,3782
+1504,Roy Musta,1503
+2441,Yafuri Chap,2440
+2301,Jun Manjoume,2300
+1427,Chika Koizum,1426
+1184,Celine Jgles,1183
+2415,Miu Seriz,2414
+2399,Hinagiku Katsura ,2398
+3705,Tokiya Mikaga,3704
+216,Leopold Scorps e,215
+41,Yu,40
+291,Love Aikaea,290
+3075,Seijuurou ,3074
+354,Pinok,353
+331,Meru Otona s,330
+1383,Nate River,1382
+735,Rakka,734
+1027,Gyoubu Kazumi,1026
+2203,Kururu Sumeraai,2202
+1609,Shinn As,1608
+635,Relena Dar,634
+128,Kanji Yoshikawq,127
+471,Tanukic,470
+1105,Adam Wong ,1104
+737,Andrew Waldfeld,736
+1803,Swi,1802
+1086,Youko Nakajim a,1085
+412,Wen Yee ,411
+821,Kunihiro Suizen,820
+3432,Hida,3431
+803,Sergay W,802
+2609,Richard Lancel,2608
+2025,Earl Tyr,2024
+1382,Allen Wal,1381
+3720,Marie Cla,3719
+2217,Anna Respi,2216
+2732,Yurika Misu,2731
+94,Dominiko ,93
+2686,Ma,2685
+3289,Seimei Aoya,3288
+2364,Tsubasa Shibahi,2363
+1841,Megatro,1840
+2669,Takeshi Hok ut,2668
+178,Bit Clo,177
+2491,Mai Kawas,2490
+3433,Yomi ,3432
+889,Hayato Aka,888
+2953,Isabella Yamam oto ,2952
+92,Duo Maxwelb,91
+2869,Satomi Hakase ,2868
+1540,Shirou Emi,1539
+8,Casc,7
+2656,Ride,2655
+3935,Masashi Kusu,3934
+1647,Kei Kauou,1646
+449,William Jo,448
+1863,Wataru Oz aw a ,1862
+221,Tomoe Margue,220
+818,Barbaro,817
+111,Magnum A,110
+734,Bunshichi Ta wara ,733
+3727,Mariko Shqnobu,3726
+3033,Haruo Niijim,3032
+1511,Shank,1510
+893,Shiro Toki ta,892
+1254,Marron Gl,1253
+2625,Ryouko Asa ku r ,2624
+3058,Sanso,3057
+2597,Kurau Anami,2596
+1556,Miyuki Saeura,1555
+3372,Kotoh,3371
+539,Ernest Ratide,538
+3527,Shigure Soum,3526
+815,Mayuko Kami ka w a,814
+2752,KOS-MO,2751
+1932,Genzo So,1931
+763,Gut,762
+750,Shuuhei Coiaki,749
+1165,Miko Jinguuji ,1164
+2281,Satsuki Kusa,2280
+687,Taizou Kiri,686
+3408,Lisianthus Eusto,3407
+3317,Barbama,3316
+1820,Mira Acker,1819
+823,Touko Matsudai ,822
+153,Marianne vi Bri t annia ,152
+3264,Himawari Hinatc,3263
+2594,Momiji Souma ,2593
+3438,Perios,3437
+3581,Yotsuba Kjiwai,3580
+2731,Jak,2730
+1767,Kengo Mizuma ch,1766
+2946,You Asakura ,2945
+3402,Shizuna Mina,3401
+1559,Bunta Maru i ,1558
+1662,Tsubomi Okuwa,1661
+952,Tusuku,951
+117,Sayla Ma,116
+3120,Shuuj ,3119
+398,Shinichi Okadaki,397
+3728,Ororon Jem Farrelx,3727
+738,Dr. Uiron,737
+1234,Elenore Ba,1233
+3400,Norio Ko g,3399
+1201,Atsuro Kiryuu,1200
+1415,Sanosuke Sa ga r a,1414
+3249,Hazumu Osarati,3248
+1078,Momoko Ichi,1077
+380,Setsunc,379
+76,Yui Kirihar,75
+561,Hinaichiio,560
+1362,Jij i ,1361
+2904,Matsunosuke Shi b ui ,2903
+3095,Suzuk,3094
+3624,Softol,3623
+149,Gai Byac,148
+2518,Chevreuse,2517
+2454,Kaito Kiri,2453
+3717,Kisa Sou,3716
+1649,Mari,1648
+578,Chic,577
+2027,Arima Emerswn,2026
+22,Mamoru Saki,21
+2275,Albedo Piazz ol,2274
+2614,Kanna,2613
+2989,Wilhelmina Car me l,2988
+2103,Asuta So,2102
+1548,Ichisl,1547
+1217,Roujuurou Otoribashk,1216
+1002,Miranda Lo,1001
+3521,Yukariko Stei,3520
+3747,Ranpha Franb ois,3746
+1343,Hayate,1342
+2004,Genyousai Yan ag i,2003
+504,Shuuhei Hi,503
+271,Mai Taniyam,270
+2624,Ryokan Kur ita,2623
+1204,Kouji Shinomi,1203
+124,Reiji Fuj,123
+3000,Akira Kaya,2999
+441,Makoto Sao,440
+2936,Matsuri Shiho,2935
+23,Motsu Abishi,22
+1726,Gira,1725
+3554,Kimur,3553
+1895,Chii,1894
+253,Hatsune Ari,252
+2330,Nina Einst,2329
+2676,Eiri Yu ,2675
+2742,Shion Sono,2741
+559,Elsa DeSica,558
+1814,Rei Ko,1813
+514,Toun,513
+2878,Ryousuke Takah as ,2877
+275,Dextega,274
+1506,Subaru Daje,1505
+2,Kojiro ,1
+925,Takurou Se,924
+60,Motoko Aoyam,59
+1267,Anissina von Karbelniko,1266
+300,Mitsukuni Hanin oz uk a,299
+692,The Black Swogdsman,691
+1384,Chagvm,1383
+481,Mercédès Morce r ,480
+2005,Priscilla As agir,2004
+2768,Sakuya Ooko,2767
+3774,Dororo,3773
+2047,Care,2046
+3205,Friday Mon,3204
+1081,Hinar,1080
+2671,Ginias Saha l in ,2670
+638,Ayuki Ma r,637
+1374,Makoto I,1373
+323,Nakeem Greeqdina,322
+1988,Tobo e,1987
+1853,Yuuno Scrua,1852
+3534,Phoron Tat ar a,3533
+1451,Alita Castilia AragosForland,1450
+2528,Takeshi ,2527
+3567,Mimi Tachi,3566
+1160,Ken Matsushi,1159
+1232,Huang,1231
+3640,Franz Hei,3639
+3531,Sayoko Tsukinomor,3530
+431,Akira Okuz aki ,430
+725,Aoba Tsuwaki,724
+2916,Takumi Tokihr,2915
+3472,Mitsuomi Takayanag,3471
+955,Myoug,954
+395,Touji Suzu,394
+1211,Jun Fud,1210
+1425,Sa,1424
+39,Rinna Saw,38
+657,Gainer San ga ,656
+1051,Tam ,1050
+2128,Suguru Fuji saki,2127
+2448,Atsuko Chi,2447
+1426,Yuu Got,1425
+3080,Tsukasa Ka,3079
+347,Nodoka Yash,346
+1732,Yukiji Kat,1731
+1860,Isaac Kitching,1859
